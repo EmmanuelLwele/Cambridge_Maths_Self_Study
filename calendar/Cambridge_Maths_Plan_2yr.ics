@@ -1,0 +1,3342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tripos Self-Study Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cambridge Maths Plan (2 years)
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a4120f85-7d96-4357-9ee6-04b39b99b850@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q1: Part IA (evening)
+DESCRIPTION:Quarter 1 (Part IA). Courses this quarter: Numbers and Sets\, G
+ roups\, Vectors and Matrices\, Differential Equations\, Analysis I\, Proba
+ bility\, Vector Calculus\, Dynamics and Relativity.\nWeekly 30 hours: Mon-
+ Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Rou
+ tine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX
+  notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/note
+ s) + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQet
+ L3husH9Y
+DTSTART;TZID=Europe/London:20261202T180000
+DTEND;TZID=Europe/London:20261202T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270302T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q1: Part IA (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:154be3ed-87b2-4548-846c-9115c367169b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q1: Part IA (Saturday deep work)
+DESCRIPTION:Quarter 1 (Part IA). Courses this quarter: Numbers and Sets\, G
+ roups\, Vectors and Matrices\, Differential Equations\, Analysis I\, Proba
+ bility\, Vector Calculus\, Dynamics and Relativity.\nWeekly 30 hours: Mon-
+ Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Rou
+ tine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX
+  notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/note
+ s) + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQet
+ L3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly total
+ : Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your day 
+ off.
+DTSTART;TZID=Europe/London:20261205T090000
+DTEND;TZID=Europe/London:20261205T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270302T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q1: Part IA (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66e950d8-0062-4698-83e6-db3939ce2ceb@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q1: Part IA (Sunday deep work)
+DESCRIPTION:Quarter 1 (Part IA). Courses this quarter: Numbers and Sets\, G
+ roups\, Vectors and Matrices\, Differential Equations\, Analysis I\, Proba
+ bility\, Vector Calculus\, Dynamics and Relativity.\nWeekly 30 hours: Mon-
+ Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Rou
+ tine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX
+  notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/note
+ s) + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQet
+ L3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly total
+ : Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your day 
+ off.
+DTSTART;TZID=Europe/London:20261206T090000
+DTEND;TZID=Europe/London:20261206T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270302T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q1: Part IA (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de9b11f5-39eb-46e6-903e-e077cf4defb4@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 1: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 1 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  start: read the schedule and first third of the notes\; Sheet 1 for each 
+ course.\nIf your PhD viva is still ahead\, run this plan at half pace unti
+ l it is done\, then catch up over 2-3 weeks.\nGuide: https://claude.ai/art
+ ifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:de322aea-b6e9-4320-a897-e44cccb551ed@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 2: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 2 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  work through the notes in order\; Sheets 1-2 for each course.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:0304a4e3-efbb-4105-bab9-a98c1a5ec8e7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 3: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 3 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  work through the notes in order\; Sheet 2 for each course.\nGuide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:26a214a1-a500-4f0b-92cc-11c7f50bfd91@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 4: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 4 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  work through the notes in order\; Sheet 3 for each course.\nGuide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:1a617399-38ff-4e41-954d-c47363ce602a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 5: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 5 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  work through the notes in order\; Sheets 3-4 for each course.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:dde93b3e-9048-4cfa-a911-e1bd16ef32dc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 6: Numbers and Sets\, Groups\, Vectors and Matrices\, Differen
+ tial Equations
+DESCRIPTION:Q1 - Part IA\, week 6 of 13.\nCourses in parallel: Numbers and 
+ Sets\, Groups\, Vectors and Matrices\, Differential Equations.\nThis week:
+  finish the notes\; do 2 past Tripos questions per course\; Sheet 4 for ea
+ ch course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:096e240d-8300-4df0-98c9-e5d531c028e7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 7: Analysis I\, Probability\, Vector Calculus\, Dynamics and R
+ elativity
+DESCRIPTION:Q1 - Part IA\, week 7 of 13.\nCourses in parallel: Analysis I\,
+  Probability\, Vector Calculus\, Dynamics and Relativity.\nThis week: star
+ t: read the schedule and first third of the notes\; Sheet 1 for each cours
+ e.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:6c640b2c-20f1-47b3-92df-c7df40f87f56@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 8: Analysis I\, Probability\, Vector Calculus\, Dynamics and R
+ elativity
+DESCRIPTION:Q1 - Part IA\, week 8 of 13.\nCourses in parallel: Analysis I\,
+  Probability\, Vector Calculus\, Dynamics and Relativity.\nThis week: work
+  through the notes in order\; Sheets 1-2 for each course.\nGuide: https://
+ claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:edf4d110-698d-4ae1-adc3-3097f18361b8@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 9: Analysis I\, Probability\, Vector Calculus\, Dynamics and R
+ elativity
+DESCRIPTION:Q1 - Part IA\, week 9 of 13.\nCourses in parallel: Analysis I\,
+  Probability\, Vector Calculus\, Dynamics and Relativity.\nThis week: work
+  through the notes in order\; Sheets 2-3 for each course.\nGuide: https://
+ claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:1b02acfd-a579-471f-9093-24c7919d7482@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 10: Analysis I\, Probability\, Vector Calculus\, Dynamics and 
+ Relativity
+DESCRIPTION:Q1 - Part IA\, week 10 of 13.\nCourses in parallel: Analysis I\
+ , Probability\, Vector Calculus\, Dynamics and Relativity.\nThis week: wor
+ k through the notes in order\; Sheets 3-4 for each course.\nGuide: https:/
+ /claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:97497d7c-436e-4429-9954-cbdfe5ee31c4@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 11: Analysis I\, Probability\, Vector Calculus\, Dynamics and 
+ Relativity
+DESCRIPTION:Q1 - Part IA\, week 11 of 13.\nCourses in parallel: Analysis I\
+ , Probability\, Vector Calculus\, Dynamics and Relativity.\nThis week: fin
+ ish the notes\; do 2 past Tripos questions per course\; Sheet 4 for each c
+ ourse.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:b4258ad8-503b-482c-bbb7-31f0c91f4111@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 12: Q1 wrap-up - timed papers & outputs
+DESCRIPTION:Q1 - Part IA\, week 12 of 13.\nTwo full timed Part IA papers (p
+ ast Tripos papers\, 2019-2024). Finish any missing example sheets.\nEnd-of
+ -quarter target: All 32 IA example sheets done\; two timed IA papers marke
+ d against your own solutions.\nGuide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:d757a680-8c2d-4b3d-a396-b4a5fefed376@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 13: Q1 wrap-up - finish outputs & review
+DESCRIPTION:Q1 - Part IA\, week 13 of 13.\nTwo full timed Part IA papers (p
+ ast Tripos papers\, 2019-2024). Finish any missing example sheets.\nEnd-of
+ -quarter target: All 32 IA example sheets done\; two timed IA papers marke
+ d against your own solutions.\nGuide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:c7f71d6e-7c5b-4f58-b005-594213dea520@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q2: Part IB (part 1) (evening)
+DESCRIPTION:Quarter 2 (Part IB (part 1)). Courses this quarter: Linear Alge
+ bra\, Analysis and Topology\, Methods\, Markov Chains\, Quantum Mechanics\
+ , Groups\, Rings and Modules\, Complex Analysis.\nWeekly 30 hours: Mon-Thu
+  18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Routin
+ e: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX no
+ tes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/notes) 
+ + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQetL3h
+ usH9Y
+DTSTART;TZID=Europe/London:20270303T180000
+DTEND;TZID=Europe/London:20270303T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270601T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q2: Part IB (part 1) (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8e1eb24-030b-42d1-8fce-8388849ada82@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q2: Part IB (part 1) (Saturday deep work)
+DESCRIPTION:Quarter 2 (Part IB (part 1)). Courses this quarter: Linear Alge
+ bra\, Analysis and Topology\, Methods\, Markov Chains\, Quantum Mechanics\
+ , Groups\, Rings and Modules\, Complex Analysis.\nWeekly 30 hours: Mon-Thu
+  18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Routin
+ e: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX no
+ tes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/notes) 
+ + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQetL3h
+ usH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly total: M
+ on-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your day off
+ .
+DTSTART;TZID=Europe/London:20270306T090000
+DTEND;TZID=Europe/London:20270306T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270601T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q2: Part IB (part 1) (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3729020-c7d9-4538-a1a1-813d791bc8d2@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q2: Part IB (part 1) (Sunday deep work)
+DESCRIPTION:Quarter 2 (Part IB (part 1)). Courses this quarter: Linear Alge
+ bra\, Analysis and Topology\, Methods\, Markov Chains\, Quantum Mechanics\
+ , Groups\, Rings and Modules\, Complex Analysis.\nWeekly 30 hours: Mon-Thu
+  18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h). Routin
+ e: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, LaTeX no
+ tes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net/notes) 
+ + course table in your guide: https://claude.ai/artifact/2eJFjV1vbXZQetL3h
+ usH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly total: M
+ on-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your day off
+ .
+DTSTART;TZID=Europe/London:20270307T090000
+DTEND;TZID=Europe/London:20270307T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270601T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q2: Part IB (part 1) (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c475363-d5f3-46b3-9d57-bc973739e6e4@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 14: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 1 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  start: read the schedule and first third of the notes\; Sheet 1 for each 
+ course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:619b8eb4-fee4-4950-bfab-abf41cc463cf@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 15: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 2 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  work through the notes in order\; Sheets 1-2 for each course.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:e275ba23-c0de-4b5b-b607-00e26e9f86ca@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 16: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 3 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  work through the notes in order\; Sheet 2 for each course.\nGuide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270324
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:3dd36fe6-f5b1-4a40-b4f2-256894625afa@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 17: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 4 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  work through the notes in order\; Sheet 3 for each course.\nGuide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270331
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:4e2b4de1-7ffd-41fc-a0a5-23243bc330fe@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 18: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 5 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  work through the notes in order\; Sheets 3-4 for each course.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:331c0f53-18d4-48da-ae0b-f9781efecaf6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 19: Linear Algebra\, Analysis and Topology\, Methods\, Markov 
+ Chains
+DESCRIPTION:Q2 - Part IB (part 1)\, week 6 of 13.\nCourses in parallel: Lin
+ ear Algebra\, Analysis and Topology\, Methods\, Markov Chains.\nThis week:
+  finish the notes\; do 2 past Tripos questions per course\; Sheet 4 for ea
+ ch course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:88437f58-8eb0-47fa-b68e-d1fd1b8fbdda@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 20: Quantum Mechanics\, Groups\, Rings and Modules\, Complex A
+ nalysis
+DESCRIPTION:Q2 - Part IB (part 1)\, week 7 of 13.\nCourses in parallel: Qua
+ ntum Mechanics\, Groups\, Rings and Modules\, Complex Analysis.\nThis week
+ : start: read the schedule and first third of the notes\; Sheet 1 for each
+  course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:26ea48d1-5869-4d72-9e8d-eff62645473a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 21: Quantum Mechanics\, Groups\, Rings and Modules\, Complex A
+ nalysis
+DESCRIPTION:Q2 - Part IB (part 1)\, week 8 of 13.\nCourses in parallel: Qua
+ ntum Mechanics\, Groups\, Rings and Modules\, Complex Analysis.\nThis week
+ : work through the notes in order\; Sheets 1-2 for each course.\nGuide: ht
+ tps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:5b05ee3d-30ae-4d2c-9b12-611f87ede32d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 22: Quantum Mechanics\, Groups\, Rings and Modules\, Complex A
+ nalysis
+DESCRIPTION:Q2 - Part IB (part 1)\, week 9 of 13.\nCourses in parallel: Qua
+ ntum Mechanics\, Groups\, Rings and Modules\, Complex Analysis.\nThis week
+ : work through the notes in order\; Sheets 2-3 for each course.\nGuide: ht
+ tps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:dcb6c1f9-de68-4bbd-aa14-bc69eb14672b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 23: Quantum Mechanics\, Groups\, Rings and Modules\, Complex A
+ nalysis
+DESCRIPTION:Q2 - Part IB (part 1)\, week 10 of 13.\nCourses in parallel: Qu
+ antum Mechanics\, Groups\, Rings and Modules\, Complex Analysis.\nThis wee
+ k: work through the notes in order\; Sheets 3-4 for each course.\nGuide: h
+ ttps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270512
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:38bf51c6-bf67-413e-9f8b-81a8d83018b0@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 24: Quantum Mechanics\, Groups\, Rings and Modules\, Complex A
+ nalysis
+DESCRIPTION:Q2 - Part IB (part 1)\, week 11 of 13.\nCourses in parallel: Qu
+ antum Mechanics\, Groups\, Rings and Modules\, Complex Analysis.\nThis wee
+ k: finish the notes\; do 2 past Tripos questions per course\; Sheet 4 for 
+ each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb7e817-c933-42dc-a81b-89650a448ca9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 25: Q2 wrap-up - timed papers & outputs
+DESCRIPTION:Q2 - Part IB (part 1)\, week 12 of 13.\nWrite your own typeset 
+ LaTeX notes for Linear Algebra and Analysis and Topology. Timed IB questio
+ ns.\nEnd-of-quarter target: Example sheets for 7 IB courses\; own LaTeX no
+ tes for Linear Algebra and Analysis.\nGuide: https://claude.ai/artifact/2e
+ JFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270526
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:29aa9d37-32b3-474e-b3af-c4e1330a1325@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 26: Q2 wrap-up - finish outputs & review
+DESCRIPTION:Q2 - Part IB (part 1)\, week 13 of 13.\nWrite your own typeset 
+ LaTeX notes for Linear Algebra and Analysis and Topology. Timed IB questio
+ ns.\nEnd-of-quarter target: Example sheets for 7 IB courses\; own LaTeX no
+ tes for Linear Algebra and Analysis.\nGuide: https://claude.ai/artifact/2e
+ JFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:f12b27bc-3ecc-4df1-9dc0-38edcdd784a3@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q3: Part IB (part 2) + first Part II course (evening)
+DESCRIPTION:Quarter 3 (Part IB (part 2) + first Part II course). Courses th
+ is quarter: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical Analy
+ sis\, Statistics\, Variational Principles\, Optimisation\, Probability and
+  Measure (Part II).\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Su
+ n 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, examp
+ le sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNo
+ tes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guide:
+  https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;TZID=Europe/London:20270602T180000
+DTEND;TZID=Europe/London:20270602T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20270831T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q3: Part IB (part 2) + first Part II course (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57b90497-3793-4836-bcd7-c682fb23d369@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q3: Part IB (part 2) + first Part II course (Saturday deep wo
+ rk)
+DESCRIPTION:Quarter 3 (Part IB (part 2) + first Part II course). Courses th
+ is quarter: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical Analy
+ sis\, Statistics\, Variational Principles\, Optimisation\, Probability and
+  Measure (Part II).\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Su
+ n 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, examp
+ le sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNo
+ tes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guide:
+  https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours 
+ of study + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8
+ h + Sun 8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20270605T090000
+DTEND;TZID=Europe/London:20270605T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270831T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q3: Part IB (part 2) + first Part II course (Saturday dee
+ p work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:196ecc4e-eda9-43b2-8664-d78af15c93ea@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q3: Part IB (part 2) + first Part II course (Sunday deep work
+ )
+DESCRIPTION:Quarter 3 (Part IB (part 2) + first Part II course). Courses th
+ is quarter: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical Analy
+ sis\, Statistics\, Variational Principles\, Optimisation\, Probability and
+  Measure (Part II).\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Su
+ n 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, examp
+ le sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNo
+ tes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guide:
+  https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours 
+ of study + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8
+ h + Sun 8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20270606T090000
+DTEND;TZID=Europe/London:20270606T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270831T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q3: Part IB (part 2) + first Part II course (Sunday deep 
+ work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7cbe1b-c685-4f63-a54d-ca43113a9d1f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 27: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 1 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: start: read the schedule and first third of the n
+ otes\; Sheet 1 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1
+ vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270609
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:8ec0e36f-8a2b-4782-8cae-80ab032788a3@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 28: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 2 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: work through the notes in order\; Sheets 1-2 for 
+ each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:1602c1c4-f234-4b21-9957-66407fa8dbea@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 29: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 3 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: work through the notes in order\; Sheet 2 for eac
+ h course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270623
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:cb46688a-2d36-41ae-a7cb-61c64ddebaf8@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 30: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 4 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: work through the notes in order\; Sheet 3 for eac
+ h course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:389a688b-eab3-43dc-9070-35d8e7b9c9dd@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 31: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 5 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: work through the notes in order\; Sheets 3-4 for 
+ each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270707
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:9c80e355-fd85-476c-9181-c0451bbce759@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 32: Geometry\, Electromagnetism\, Fluid Dynamics\, Numerical A
+ nalysis
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 6 of 13.\nC
+ ourses in parallel: Geometry\, Electromagnetism\, Fluid Dynamics\, Numeric
+ al Analysis.\nThis week: finish the notes\; do 2 past Tripos questions per
+  course\; Sheet 4 for each course.\nGuide: https://claude.ai/artifact/2eJF
+ jV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270714
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:3bdb4b59-f454-4ba1-b520-efda1cbbc385@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 33: Statistics\, Variational Principles\, Optimisation\, Proba
+ bility and Measure (Part II)
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 7 of 13.\nC
+ ourses in parallel: Statistics\, Variational Principles\, Optimisation\, P
+ robability and Measure (Part II).\nThis week: start: read the schedule and
+  first third of the notes\; Sheet 1 for each course.\nGuide: https://claud
+ e.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:dbfed79a-3f4a-4168-a6c9-983a66d85479@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 34: Statistics\, Variational Principles\, Optimisation\, Proba
+ bility and Measure (Part II)
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 8 of 13.\nC
+ ourses in parallel: Statistics\, Variational Principles\, Optimisation\, P
+ robability and Measure (Part II).\nThis week: work through the notes in or
+ der\; Sheets 1-2 for each course.\nGuide: https://claude.ai/artifact/2eJFj
+ V1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270728
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:93e93fb9-d05c-4b06-bb50-4ecd2c89c465@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 35: Statistics\, Variational Principles\, Optimisation\, Proba
+ bility and Measure (Part II)
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 9 of 13.\nC
+ ourses in parallel: Statistics\, Variational Principles\, Optimisation\, P
+ robability and Measure (Part II).\nThis week: work through the notes in or
+ der\; Sheets 2-3 for each course.\nGuide: https://claude.ai/artifact/2eJFj
+ V1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270804
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:a90b73f7-c73c-41d1-bf3c-134e1081b89f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 36: Statistics\, Variational Principles\, Optimisation\, Proba
+ bility and Measure (Part II)
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 10 of 13.\n
+ Courses in parallel: Statistics\, Variational Principles\, Optimisation\, 
+ Probability and Measure (Part II).\nThis week: work through the notes in o
+ rder\; Sheets 3-4 for each course.\nGuide: https://claude.ai/artifact/2eJF
+ jV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:ad1f78dd-d233-4107-9cda-84f26152261c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 37: Statistics\, Variational Principles\, Optimisation\, Proba
+ bility and Measure (Part II)
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 11 of 13.\n
+ Courses in parallel: Statistics\, Variational Principles\, Optimisation\, 
+ Probability and Measure (Part II).\nThis week: finish the notes\; do 2 pas
+ t Tripos questions per course\; Sheet 4 for each course.\nGuide: https://c
+ laude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:68a03863-e476-4cc3-a029-472c6202464b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 38: Q3 wrap-up - timed papers & outputs
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 12 of 13.\n
+ CATAM IB projects 1.1\, 1.2\, 2.1\, 2.4 (Python + LaTeX reports). Two time
+ d IB papers.\nEnd-of-quarter target: CATAM IB projects written up\; two ti
+ med IB papers\; Probability and Measure under way.\nGuide: https://claude.
+ ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270825
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:8f6b9a34-0b3d-4ebe-9506-0e18b864c68a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 39: Q3 wrap-up - finish outputs & review
+DESCRIPTION:Q3 - Part IB (part 2) + first Part II course\, week 13 of 13.\n
+ CATAM IB projects 1.1\, 1.2\, 2.1\, 2.4 (Python + LaTeX reports). Two time
+ d IB papers.\nEnd-of-quarter target: CATAM IB projects written up\; two ti
+ med IB papers\; Probability and Measure under way.\nGuide: https://claude.
+ ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:2deefa0f-7df5-4c1a-84ca-ec46dc8fc7bd@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q4: Part II block A (evening)
+DESCRIPTION:Quarter 4 (Part II block A). Courses this quarter: Linear Analy
+ sis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II)\, Princi
+ ples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\nW
+ eekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-
+ min lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed 
+ questions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec4
+ 1.user.srcf.net/notes) + course table in your guide: https://claude.ai/art
+ ifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;TZID=Europe/London:20270901T180000
+DTEND;TZID=Europe/London:20270901T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20271130T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q4: Part II block A (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a421c44-e4ba-4fba-86fb-62f72e835af2@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q4: Part II block A (Saturday deep work)
+DESCRIPTION:Quarter 4 (Part II block A). Courses this quarter: Linear Analy
+ sis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II)\, Princi
+ ples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\nW
+ eekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-
+ min lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed 
+ questions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec4
+ 1.user.srcf.net/notes) + course table in your guide: https://claude.ai/art
+ ifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute
+  lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours.
+  Friday is your day off.
+DTSTART;TZID=Europe/London:20270904T090000
+DTEND;TZID=Europe/London:20270904T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20271130T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q4: Part II block A (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c45acac4-b180-4098-a89e-79e6ec19dabd@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q4: Part II block A (Sunday deep work)
+DESCRIPTION:Quarter 4 (Part II block A). Courses this quarter: Linear Analy
+ sis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II)\, Princi
+ ples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\nW
+ eekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-
+ min lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed 
+ questions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec4
+ 1.user.srcf.net/notes) + course table in your guide: https://claude.ai/art
+ ifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute
+  lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours.
+  Friday is your day off.
+DTSTART;TZID=Europe/London:20270905T090000
+DTEND;TZID=Europe/London:20270905T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20271130T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q4: Part II block A (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d022f74f-c80d-413c-bef6-8ab8370e8f9f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 40: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 1 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: start: read the schedule and first third of the notes\; Sheet
+  1 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3hus
+ H9Y
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270908
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:dc86635f-0bf1-49e8-99ed-4e3c1b8a471f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 41: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 2 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: work through the notes in order\; Sheets 1-2 for each course.
+ \nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270915
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:686cd9bb-1300-412d-8516-86494441c847@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 42: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 3 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: work through the notes in order\; Sheet 2 for each course.\nG
+ uide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270922
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:18a3cb21-5bc2-40f2-a7bb-4e9d0350678d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 43: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 4 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: work through the notes in order\; Sheet 3 for each course.\nG
+ uide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270929
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:f9117739-5fad-4536-9ea1-8c2e161dd528@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 44: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 5 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: work through the notes in order\; Sheets 3-4 for each course.
+ \nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bdc54ea0-decf-4fe2-9566-71073967afd7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 45: Linear Analysis\, Galois Theory\, Dynamical Systems\, Nume
+ rical Analysis (II)
+DESCRIPTION:Q4 - Part II block A\, week 6 of 13.\nCourses in parallel: Line
+ ar Analysis\, Galois Theory\, Dynamical Systems\, Numerical Analysis (II).
+ \nThis week: finish the notes\; do 2 past Tripos questions per course\; Sh
+ eet 4 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3
+ husH9Y
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271013
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bfde967b-6fdd-4b7e-95af-228b45f460a9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 46: Principles of Statistics\, Number Theory\, Graph Theory\, 
+ Asymptotic Methods
+DESCRIPTION:Q4 - Part II block A\, week 7 of 13.\nCourses in parallel: Prin
+ ciples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\
+ nThis week: start: read the schedule and first third of the notes\; Sheet 
+ 1 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH
+ 9Y
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271020
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:9c3eb218-8b21-43b9-9014-3bd68ac76e4f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 47: Principles of Statistics\, Number Theory\, Graph Theory\, 
+ Asymptotic Methods
+DESCRIPTION:Q4 - Part II block A\, week 8 of 13.\nCourses in parallel: Prin
+ ciples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\
+ nThis week: work through the notes in order\; Sheets 1-2 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271027
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:d693b569-5c29-4a6c-b4b2-dda2346f4d2f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 48: Principles of Statistics\, Number Theory\, Graph Theory\, 
+ Asymptotic Methods
+DESCRIPTION:Q4 - Part II block A\, week 9 of 13.\nCourses in parallel: Prin
+ ciples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.\
+ nThis week: work through the notes in order\; Sheets 2-3 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271103
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bc94ab69-6b57-48b5-a988-db730b93a7b8@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 49: Principles of Statistics\, Number Theory\, Graph Theory\, 
+ Asymptotic Methods
+DESCRIPTION:Q4 - Part II block A\, week 10 of 13.\nCourses in parallel: Pri
+ nciples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.
+ \nThis week: work through the notes in order\; Sheets 3-4 for each course.
+ \nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271110
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:e26b004e-c296-4e4a-ab2b-5fd42329e071@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 50: Principles of Statistics\, Number Theory\, Graph Theory\, 
+ Asymptotic Methods
+DESCRIPTION:Q4 - Part II block A\, week 11 of 13.\nCourses in parallel: Pri
+ nciples of Statistics\, Number Theory\, Graph Theory\, Asymptotic Methods.
+ \nThis week: finish the notes\; do 2 past Tripos questions per course\; Sh
+ eet 4 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3
+ husH9Y
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271117
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0717ec-2050-4e88-abe7-f76fdb660248@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 51: Q4 wrap-up - timed papers & outputs
+DESCRIPTION:Q4 - Part II block A\, week 12 of 13.\nCATAM II projects 1.3 (P
+ arabolic PDEs) and 12.9 (Nonlinear Oscillators).\nEnd-of-quarter target: 8
+  Part II courses done\; CATAM II 1.3 + 12.9 written up.\nGuide: https://cl
+ aude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271124
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:831669a1-48ea-4caf-a803-2327054f61c6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 52: Q4 wrap-up - finish outputs & review
+DESCRIPTION:Q4 - Part II block A\, week 13 of 13.\nCATAM II projects 1.3 (P
+ arabolic PDEs) and 12.9 (Nonlinear Oscillators).\nEnd-of-quarter target: 8
+  Part II courses done\; CATAM II 1.3 + 12.9 written up.\nGuide: https://cl
+ aude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271201
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:5f68eb8b-8396-4fee-8a66-f72ce4c2278a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q5: Part II block B (evening)
+DESCRIPTION:Quarter 5 (Part II block B). Courses this quarter: Fluid Dynami
+ cs (II)\, Mathematical Biology\, Mathematics of Machine Learning\, Applied
+  Probability\, Statistical Modelling\, Analysis of Functions\, Differentia
+ l Geometry\, Representation Theory\, Algebraic Topology.\nWeekly 30 hours:
+  Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h)
+ . Routine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, 
+ LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net
+ /notes) + course table in your guide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y
+DTSTART;TZID=Europe/London:20271201T180000
+DTEND;TZID=Europe/London:20271201T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20280229T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q5: Part II block B (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e136007-5a44-4665-add5-8b75928bbb46@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q5: Part II block B (Saturday deep work)
+DESCRIPTION:Quarter 5 (Part II block B). Courses this quarter: Fluid Dynami
+ cs (II)\, Mathematical Biology\, Mathematics of Machine Learning\, Applied
+  Probability\, Statistical Modelling\, Analysis of Functions\, Differentia
+ l Geometry\, Representation Theory\, Algebraic Topology.\nWeekly 30 hours:
+  Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h)
+ . Routine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, 
+ LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net
+ /notes) + course table in your guide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly 
+ total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your
+  day off.
+DTSTART;TZID=Europe/London:20271204T090000
+DTEND;TZID=Europe/London:20271204T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20280229T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q5: Part II block B (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d7efccb-7437-407f-965a-7f1cbb0a9a26@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q5: Part II block B (Sunday deep work)
+DESCRIPTION:Quarter 5 (Part II block B). Courses this quarter: Fluid Dynami
+ cs (II)\, Mathematical Biology\, Mathematics of Machine Learning\, Applied
+  Probability\, Statistical Modelling\, Analysis of Functions\, Differentia
+ l Geometry\, Representation Theory\, Algebraic Topology.\nWeekly 30 hours:
+  Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min lunch (16h)
+ . Routine: notes/lectures 10h\, example sheets 12h\, timed questions 4h\, 
+ LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.user.srcf.net
+ /notes) + course table in your guide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lunch. Weekly 
+ total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Friday is your
+  day off.
+DTSTART;TZID=Europe/London:20271205T090000
+DTEND;TZID=Europe/London:20271205T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20280229T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q5: Part II block B (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:30069b9d-0fc5-4170-a35d-a26d636e8c9c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 53: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 1 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: start: read the 
+ schedule and first third of the notes\; Sheet 1 for each course.\nGuide: h
+ ttps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271208
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:31f7484b-7479-489b-93d7-9d8041456969@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 54: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 2 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: work through the
+  notes in order\; Sheets 1-2 for each course.\nGuide: https://claude.ai/ar
+ tifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271215
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:a32a96bd-eeee-46e7-bec5-081a280fea55@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 55: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 3 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: work through the
+  notes in order\; Sheet 2 for each course.\nGuide: https://claude.ai/artif
+ act/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271222
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:ed13b354-02ce-44db-91fe-b9c573f77862@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 56: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 4 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: work through the
+  notes in order\; Sheet 3 for each course.\nGuide: https://claude.ai/artif
+ act/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271229
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:5d0e2e27-137a-4c89-86fb-ca090f2ec519@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 57: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 5 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: work through the
+  notes in order\; Sheets 3-4 for each course.\nGuide: https://claude.ai/ar
+ tifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20280105
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:71720524-6a7a-4cd6-a839-1ec908e31abd@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 58: Fluid Dynamics (II)\, Mathematical Biology\, Mathematics o
+ f Machine Learning\, Applied Probability\, Statistical Modelling
+DESCRIPTION:Q5 - Part II block B\, week 6 of 13.\nCourses in parallel: Flui
+ d Dynamics (II)\, Mathematical Biology\, Mathematics of Machine Learning\,
+  Applied Probability\, Statistical Modelling.\nThis week: finish the notes
+ \; do 2 past Tripos questions per course\; Sheet 4 for each course.\nGuide
+ : https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280112
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bae8f1eb-bfa0-4d53-8294-cd6f713b756f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 59: Analysis of Functions\, Differential Geometry\, Representa
+ tion Theory\, Algebraic Topology
+DESCRIPTION:Q5 - Part II block B\, week 7 of 13.\nCourses in parallel: Anal
+ ysis of Functions\, Differential Geometry\, Representation Theory\, Algebr
+ aic Topology.\nThis week: start: read the schedule and first third of the 
+ notes\; Sheet 1 for each course.\nGuide: https://claude.ai/artifact/2eJFjV
+ 1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280119
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:2c4b50b1-6a5a-4f62-85a4-fbff3a4069e4@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 60: Analysis of Functions\, Differential Geometry\, Representa
+ tion Theory\, Algebraic Topology
+DESCRIPTION:Q5 - Part II block B\, week 8 of 13.\nCourses in parallel: Anal
+ ysis of Functions\, Differential Geometry\, Representation Theory\, Algebr
+ aic Topology.\nThis week: work through the notes in order\; Sheets 1-2 for
+  each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280126
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:15f41052-cac5-41dd-962f-0ba9d55fed40@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 61: Analysis of Functions\, Differential Geometry\, Representa
+ tion Theory\, Algebraic Topology
+DESCRIPTION:Q5 - Part II block B\, week 9 of 13.\nCourses in parallel: Anal
+ ysis of Functions\, Differential Geometry\, Representation Theory\, Algebr
+ aic Topology.\nThis week: work through the notes in order\; Sheets 2-3 for
+  each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280202
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:be9ff304-5a87-471b-8da6-fa3cd37f9f31@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 62: Analysis of Functions\, Differential Geometry\, Representa
+ tion Theory\, Algebraic Topology
+DESCRIPTION:Q5 - Part II block B\, week 10 of 13.\nCourses in parallel: Ana
+ lysis of Functions\, Differential Geometry\, Representation Theory\, Algeb
+ raic Topology.\nThis week: work through the notes in order\; Sheets 3-4 fo
+ r each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280209
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f164ab-ea7e-41aa-90b3-790c5adb6ae9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 63: Analysis of Functions\, Differential Geometry\, Representa
+ tion Theory\, Algebraic Topology
+DESCRIPTION:Q5 - Part II block B\, week 11 of 13.\nCourses in parallel: Ana
+ lysis of Functions\, Differential Geometry\, Representation Theory\, Algeb
+ raic Topology.\nThis week: finish the notes\; do 2 past Tripos questions p
+ er course\; Sheet 4 for each course.\nGuide: https://claude.ai/artifact/2e
+ JFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280216
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bc72291b-3088-4b13-8b16-d4d5712eed33@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 64: Q5 wrap-up - timed papers & outputs
+DESCRIPTION:Q5 - Part II block B\, week 12 of 13.\nCATAM II projects 1.8 (H
+ yperbolic PDEs) and 3.1 (Boundary-Layer Flow): 30 units complete.\nEnd-of-
+ quarter target: 9 more Part II courses\; CATAM II bundle (31 units) comple
+ te.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280223
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:4dcf9ac3-653e-4e77-9322-b663160d45b7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 65: Q5 wrap-up - finish outputs & review
+DESCRIPTION:Q5 - Part II block B\, week 13 of 13.\nCATAM II projects 1.8 (H
+ yperbolic PDEs) and 3.1 (Boundary-Layer Flow): 30 units complete.\nEnd-of-
+ quarter target: 9 more Part II courses\; CATAM II bundle (31 units) comple
+ te.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280301
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:b6de1e5c-84bf-43dd-8e62-b6cae6e72d67@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q6: Part II block C + Part II dissertation (evening)
+DESCRIPTION:Quarter 6 (Part II block C + Part II dissertation). Courses thi
+ s quarter: Statistical Physics\, Waves\, Further Complex Methods\, Integra
+ ble Systems.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00
+ -17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, example shee
+ ts 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNotes: De
+ xter Chua (dec41.user.srcf.net/notes) + course table in your guide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;TZID=Europe/London:20280301T180000
+DTEND;TZID=Europe/London:20280301T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20280530T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q6: Part II block C + Part II dissertation (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c704e47-cfdf-4499-b126-69ea2181f29d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q6: Part II block C + Part II dissertation (Saturday deep wor
+ k)
+DESCRIPTION:Quarter 6 (Part II block C + Part II dissertation). Courses thi
+ s quarter: Statistical Physics\, Waves\, Further Complex Methods\, Integra
+ ble Systems.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00
+ -17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, example shee
+ ts 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNotes: De
+ xter Chua (dec41.user.srcf.net/notes) + course table in your guide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of stud
+ y + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun
+  8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20280304T090000
+DTEND;TZID=Europe/London:20280304T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20280530T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q6: Part II block C + Part II dissertation (Saturday deep
+  work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b919e0f-e4eb-47eb-808e-1811acb80445@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q6: Part II block C + Part II dissertation (Sunday deep work)
+DESCRIPTION:Quarter 6 (Part II block C + Part II dissertation). Courses thi
+ s quarter: Statistical Physics\, Waves\, Further Complex Methods\, Integra
+ ble Systems.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00
+ -17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, example shee
+ ts 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\nNotes: De
+ xter Chua (dec41.user.srcf.net/notes) + course table in your guide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of stud
+ y + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun
+  8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20280305T090000
+DTEND;TZID=Europe/London:20280305T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20280530T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q6: Part II block C + Part II dissertation (Sunday deep w
+ ork)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75822a74-8034-4f0a-af3f-fa2b89d13756@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 66: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 1 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: start: read the schedule and first third 
+ of the notes\; Sheet 1 for each course.\nGuide: https://claude.ai/artifact
+ /2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280308
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:6046ccf2-bb7f-45bb-9e7c-03d2bff76a41@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 67: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 2 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheet 1
+  for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9
+ Y
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280315
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:3afe6ce2-6203-4557-b538-181ac189a6c6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 68: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 3 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheets 
+ 1-2 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3hu
+ sH9Y
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280322
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:4a0f9590-ca17-4c71-ac7a-3d2ce8415c94@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 69: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 4 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheet 2
+  for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9
+ Y
+DTSTART;VALUE=DATE:20280322
+DTEND;VALUE=DATE:20280329
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:31abf260-8c4f-4305-bc7b-5257a49d39ee@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 70: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 5 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheet 2
+  for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9
+ Y
+DTSTART;VALUE=DATE:20280329
+DTEND;VALUE=DATE:20280405
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:6d747cab-1484-4f32-89c4-32cdfff23aa6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 71: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 6 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheets 
+ 2-3 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3hu
+ sH9Y
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280412
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:39d14158-fb72-41b2-9e8e-56c4eeed1961@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 72: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 7 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheet 3
+  for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9
+ Y
+DTSTART;VALUE=DATE:20280412
+DTEND;VALUE=DATE:20280419
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:f304971b-77c6-4f55-b7f7-d654a26a9bb7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 73: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 8 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheet 3
+  for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9
+ Y
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280426
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:25ff2ef3-e648-4ef5-b853-0b3d9a3743d2@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 74: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 9 of 13.\nCo
+ urses in parallel: Statistical Physics\, Waves\, Further Complex Methods\,
+  Integrable Systems.\nThis week: work through the notes in order\; Sheets 
+ 3-4 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3hu
+ sH9Y
+DTSTART;VALUE=DATE:20280426
+DTEND;VALUE=DATE:20280503
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:14a90f65-b63d-403e-9418-7fe516fa5ef8@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 75: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 10 of 13.\nC
+ ourses in parallel: Statistical Physics\, Waves\, Further Complex Methods\
+ , Integrable Systems.\nThis week: work through the notes in order\; Sheet 
+ 4 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH
+ 9Y
+DTSTART;VALUE=DATE:20280503
+DTEND;VALUE=DATE:20280510
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:e9749c97-9680-43ab-800a-c00e70d2f226@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 76: Statistical Physics\, Waves\, Further Complex Methods\, In
+ tegrable Systems
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 11 of 13.\nC
+ ourses in parallel: Statistical Physics\, Waves\, Further Complex Methods\
+ , Integrable Systems.\nThis week: finish the notes\; do 2 past Tripos ques
+ tions per course\; Sheet 4 for each course.\nGuide: https://claude.ai/arti
+ fact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280517
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:551e185d-8f35-4184-9ce9-4ce01c6caffb@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 77: Q6 wrap-up - timed papers & outputs
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 12 of 13.\nP
+ art II dissertation (P1 recommended: 'When Do Physics-Informed Networks Be
+ at Classical Solvers?'). Four timed Part II papers. Draft flagship paper F
+ 1.\nEnd-of-quarter target: Part II dissertation (25-40 pages)\; four timed
+  Part II papers\; F1 drafted.\nGuide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y
+DTSTART;VALUE=DATE:20280517
+DTEND;VALUE=DATE:20280524
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:ee6644fd-e888-4e35-8f9e-0fb2cc21979a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 78: Q6 wrap-up - finish outputs & review
+DESCRIPTION:Q6 - Part II block C + Part II dissertation\, week 13 of 13.\nP
+ art II dissertation (P1 recommended: 'When Do Physics-Informed Networks Be
+ at Classical Solvers?'). Four timed Part II papers. Draft flagship paper F
+ 1.\nEnd-of-quarter target: Part II dissertation (25-40 pages)\; four timed
+  Part II papers\; F1 drafted.\nGuide: https://claude.ai/artifact/2eJFjV1vb
+ XZQetL3husH9Y
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280531
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:cb63ba42-b8c9-4f19-8236-9020dbeadeed@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q7: Part III block 1 (evening)
+DESCRIPTION:Quarter 7 (Part III block 1). Courses this quarter: Analysis of
+  PDEs\, Elliptic PDEs\, Stochastic Calculus\, Spectra\, Algorithms\, and D
+ ata in Infinite Dimensions\, Mathematical Methods in Data Science\, Modern
+  Statistical Methods.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + 
+ Sun 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, exa
+ mple sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\n
+ Notes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guid
+ e: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;TZID=Europe/London:20280531T180000
+DTEND;TZID=Europe/London:20280531T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20280829T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q7: Part III block 1 (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39aa4f70-7c8b-480c-be58-f1185849a197@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q7: Part III block 1 (Saturday deep work)
+DESCRIPTION:Quarter 7 (Part III block 1). Courses this quarter: Analysis of
+  PDEs\, Elliptic PDEs\, Stochastic Calculus\, Spectra\, Algorithms\, and D
+ ata in Infinite Dimensions\, Mathematical Methods in Data Science\, Modern
+  Statistical Methods.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + 
+ Sun 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, exa
+ mple sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\n
+ Notes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guid
+ e: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hour
+ s of study + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat
+  8h + Sun 8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20280603T090000
+DTEND;TZID=Europe/London:20280603T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20280829T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q7: Part III block 1 (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6751f80-3809-488e-ad29-817de46c51f7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q7: Part III block 1 (Sunday deep work)
+DESCRIPTION:Quarter 7 (Part III block 1). Courses this quarter: Analysis of
+  PDEs\, Elliptic PDEs\, Stochastic Calculus\, Spectra\, Algorithms\, and D
+ ata in Infinite Dimensions\, Mathematical Methods in Data Science\, Modern
+  Statistical Methods.\nWeekly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + 
+ Sun 09:00-17:30 with 30-min lunch (16h). Routine: notes/lectures 10h\, exa
+ mple sheets 12h\, timed questions 4h\, LaTeX notes/research 4h per week.\n
+ Notes: Dexter Chua (dec41.user.srcf.net/notes) + course table in your guid
+ e: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hour
+ s of study + a 30-minute lunch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat
+  8h + Sun 8h = 30 hours. Friday is your day off.
+DTSTART;TZID=Europe/London:20280604T090000
+DTEND;TZID=Europe/London:20280604T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20280829T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q7: Part III block 1 (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:105d4998-a066-4fd4-8aeb-63df72eaee37@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 79: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 1 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: start: re
+ ad the schedule and first third of the notes\; Sheet 1 for each course.\nG
+ uide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280607
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a1d7dc-6642-407d-a320-b60a770680a6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 80: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 2 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: work thro
+ ugh the notes in order\; Sheets 1-2 for each course.\nGuide: https://claud
+ e.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280614
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:c5cf83b6-ae5a-45db-8685-1bc4f9369c81@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 81: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 3 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: work thro
+ ugh the notes in order\; Sheet 2 for each course.\nGuide: https://claude.a
+ i/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280614
+DTEND;VALUE=DATE:20280621
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:27806e13-a94a-4ff6-aadb-ec8765e46cdf@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 82: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 4 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: work thro
+ ugh the notes in order\; Sheet 3 for each course.\nGuide: https://claude.a
+ i/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280628
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:0fd50307-dad7-43b9-b335-2ce3b2385526@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 83: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 5 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: work thro
+ ugh the notes in order\; Sheets 3-4 for each course.\nGuide: https://claud
+ e.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280628
+DTEND;VALUE=DATE:20280705
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:a8236416-3808-4f67-9bbc-7f97242a27e0@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 84: Analysis of PDEs\, Elliptic PDEs\, Stochastic Calculus
+DESCRIPTION:Q7 - Part III block 1\, week 6 of 13.\nCourses in parallel: Ana
+ lysis of PDEs\, Elliptic PDEs\, Stochastic Calculus.\nThis week: finish th
+ e notes\; do 2 past Tripos questions per course\; Sheet 4 for each course.
+ \nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280712
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:8b233a9a-2c20-4c65-9680-d0690046949e@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 85: Spectra\, Algorithms\, and Data in Infinite Dimensions\, M
+ athematical Methods in Data Science\, Modern Statistical Methods
+DESCRIPTION:Q7 - Part III block 1\, week 7 of 13.\nCourses in parallel: Spe
+ ctra\, Algorithms\, and Data in Infinite Dimensions\, Mathematical Methods
+  in Data Science\, Modern Statistical Methods.\nThis week: start: read the
+  schedule and first third of the notes\; Sheet 1 for each course.\nGuide: 
+ https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280712
+DTEND;VALUE=DATE:20280719
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:db52cd70-5b59-4ab7-b3a3-0b22a7328435@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 86: Spectra\, Algorithms\, and Data in Infinite Dimensions\, M
+ athematical Methods in Data Science\, Modern Statistical Methods
+DESCRIPTION:Q7 - Part III block 1\, week 8 of 13.\nCourses in parallel: Spe
+ ctra\, Algorithms\, and Data in Infinite Dimensions\, Mathematical Methods
+  in Data Science\, Modern Statistical Methods.\nThis week: work through th
+ e notes in order\; Sheets 1-2 for each course.\nGuide: https://claude.ai/a
+ rtifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280726
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:f7266118-5c8a-4d49-982d-75851cd40827@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 87: Spectra\, Algorithms\, and Data in Infinite Dimensions\, M
+ athematical Methods in Data Science\, Modern Statistical Methods
+DESCRIPTION:Q7 - Part III block 1\, week 9 of 13.\nCourses in parallel: Spe
+ ctra\, Algorithms\, and Data in Infinite Dimensions\, Mathematical Methods
+  in Data Science\, Modern Statistical Methods.\nThis week: work through th
+ e notes in order\; Sheets 2-3 for each course.\nGuide: https://claude.ai/a
+ rtifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280726
+DTEND;VALUE=DATE:20280802
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:e90fbba8-c3d1-4535-880d-a25d1a1ee4a7@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 88: Spectra\, Algorithms\, and Data in Infinite Dimensions\, M
+ athematical Methods in Data Science\, Modern Statistical Methods
+DESCRIPTION:Q7 - Part III block 1\, week 10 of 13.\nCourses in parallel: Sp
+ ectra\, Algorithms\, and Data in Infinite Dimensions\, Mathematical Method
+ s in Data Science\, Modern Statistical Methods.\nThis week: work through t
+ he notes in order\; Sheets 3-4 for each course.\nGuide: https://claude.ai/
+ artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280809
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:297cc8fe-7c9b-4f8e-a557-ec504cb188a9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 89: Spectra\, Algorithms\, and Data in Infinite Dimensions\, M
+ athematical Methods in Data Science\, Modern Statistical Methods
+DESCRIPTION:Q7 - Part III block 1\, week 11 of 13.\nCourses in parallel: Sp
+ ectra\, Algorithms\, and Data in Infinite Dimensions\, Mathematical Method
+ s in Data Science\, Modern Statistical Methods.\nThis week: finish the not
+ es\; do 2 past Tripos questions per course\; Sheet 4 for each course.\nGui
+ de: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280816
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:9240153a-73cb-4a2e-9426-58ecca33e70c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 90: Q7 wrap-up - timed papers & outputs
+DESCRIPTION:Q7 - Part III block 1\, week 12 of 13.\nChoose Part III essay (
+ E1\, E3 or E7)\; literature map of 30-40 papers. Submit F1.\nEnd-of-quarte
+ r target: 6 Part III courses\; essay title fixed\; F1 submitted.\nGuide: h
+ ttps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280816
+DTEND;VALUE=DATE:20280823
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea744e9-d239-498f-9283-dfa93c85f8e6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 91: Q7 wrap-up - finish outputs & review
+DESCRIPTION:Q7 - Part III block 1\, week 13 of 13.\nChoose Part III essay (
+ E1\, E3 or E7)\; literature map of 30-40 papers. Submit F1.\nEnd-of-quarte
+ r target: 6 Part III courses\; essay title fixed\; F1 submitted.\nGuide: h
+ ttps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280830
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:803fa60f-a515-47e0-b903-a220b0e91325@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q8: Part III block 2 + exams (evening)
+DESCRIPTION:Quarter 8 (Part III block 2 + exams). Courses this quarter: App
+ lied Analysis\, Concentration Inequalities\, Part III essay writing.\nWeek
+ ly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min
+  lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed que
+ stions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.u
+ ser.srcf.net/notes) + course table in your guide: https://claude.ai/artifa
+ ct/2eJFjV1vbXZQetL3husH9Y
+DTSTART;TZID=Europe/London:20280830T180000
+DTEND;TZID=Europe/London:20280830T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;UNTIL=20281128T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q8: Part III block 2 + exams (evening)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e79c60fd-ce01-4629-9b08-3b86fbae5532@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q8: Part III block 2 + exams (Saturday deep work)
+DESCRIPTION:Quarter 8 (Part III block 2 + exams). Courses this quarter: App
+ lied Analysis\, Concentration Inequalities\, Part III essay writing.\nWeek
+ ly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min
+  lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed que
+ stions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.u
+ ser.srcf.net/notes) + course table in your guide: https://claude.ai/artifa
+ ct/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lu
+ nch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Fr
+ iday is your day off.
+DTSTART;TZID=Europe/London:20280902T090000
+DTEND;TZID=Europe/London:20280902T173000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20281128T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q8: Part III block 2 + exams (Saturday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:076e3f6d-1e36-4f7a-b4f9-36b5ccd4bfe0@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Study Q8: Part III block 2 + exams (Sunday deep work)
+DESCRIPTION:Quarter 8 (Part III block 2 + exams). Courses this quarter: App
+ lied Analysis\, Concentration Inequalities\, Part III essay writing.\nWeek
+ ly 30 hours: Mon-Thu 18:00-21:30 (14h)\, Sat + Sun 09:00-17:30 with 30-min
+  lunch (16h). Routine: notes/lectures 10h\, example sheets 12h\, timed que
+ stions 4h\, LaTeX notes/research 4h per week.\nNotes: Dexter Chua (dec41.u
+ ser.srcf.net/notes) + course table in your guide: https://claude.ai/artifa
+ ct/2eJFjV1vbXZQetL3husH9Y\n09:00-17:30 = 8 hours of study + a 30-minute lu
+ nch. Weekly total: Mon-Thu 4 x 3.5h (14h) + Sat 8h + Sun 8h = 30 hours. Fr
+ iday is your day off.
+DTSTART;TZID=Europe/London:20280903T090000
+DTEND;TZID=Europe/London:20280903T173000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20281128T235959Z
+CATEGORIES:Tripos study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Study Q8: Part III block 2 + exams (Sunday deep work)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4df5575f-8352-45ee-bbf9-35943bf41b69@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 92: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 1 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: start: read the schedule and first third of the notes\; She
+ et 1 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3h
+ usH9Y
+DTSTART;VALUE=DATE:20280830
+DTEND;VALUE=DATE:20280906
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:c69e0390-1eed-4625-8a35-78a73f8fc1b1@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 93: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 2 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheet 1 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280906
+DTEND;VALUE=DATE:20280913
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:faa6c0f6-17cd-4471-98cb-d8ae20a99596@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 94: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 3 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheets 1-2 for each cours
+ e.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280913
+DTEND;VALUE=DATE:20280920
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:77e416bf-d6b6-4dab-85bf-5eaccc7a657c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 95: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 4 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheet 2 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280927
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c2410f-128d-4def-a57b-7648cea8cfb9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 96: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 5 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheet 2 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20281004
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:0e08a1c5-fa6d-496a-930b-25a1a2b2db08@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 97: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 6 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheets 2-3 for each cours
+ e.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281011
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:1a787505-c3b5-4e05-b37d-7732c98fc2ee@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 98: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 7 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheet 3 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281018
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:087494f2-8d01-4b2d-8024-977dcb14fa42@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 99: Applied Analysis\, Concentration Inequalities\, Part III e
+ ssay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 8 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheet 3 for each course.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281025
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bab8dae0-3ab9-4a71-8bf5-4ce513ac392c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 100: Applied Analysis\, Concentration Inequalities\, Part III 
+ essay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 9 of 13.\nCourses in paral
+ lel: Applied Analysis\, Concentration Inequalities\, Part III essay writin
+ g.\nThis week: work through the notes in order\; Sheets 3-4 for each cours
+ e.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281101
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:c3716730-5ce1-4ba1-8255-c8d081839f5d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 101: Applied Analysis\, Concentration Inequalities\, Part III 
+ essay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 10 of 13.\nCourses in para
+ llel: Applied Analysis\, Concentration Inequalities\, Part III essay writi
+ ng.\nThis week: work through the notes in order\; Sheet 4 for each course.
+ \nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281108
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4b0f8f-6cf1-4f45-9b32-6f2b0f6d5018@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 102: Applied Analysis\, Concentration Inequalities\, Part III 
+ essay writing
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 11 of 13.\nCourses in para
+ llel: Applied Analysis\, Concentration Inequalities\, Part III essay writi
+ ng.\nThis week: finish the notes\; do 2 past Tripos questions per course\;
+  Sheet 4 for each course.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQe
+ tL3husH9Y
+DTSTART;VALUE=DATE:20281108
+DTEND;VALUE=DATE:20281115
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:600b1d78-a225-4d17-9e09-7a519378ee64@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 103: Q8 wrap-up - timed papers & outputs
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 12 of 13.\nFinish Part III
+  essay (~40 pages\, alpha standard). Timed Part III past papers for all 8 
+ courses. Submit F2. Fellowship applications. Publish one set of public lec
+ ture notes.\nEnd-of-quarter target: Part III essay done\; timed Part III p
+ apers\; F2 submitted\; fellowship applications sent.\nGuide: https://claud
+ e.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281122
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:3483696f-c93c-4308-b359-b162505505d6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Week 104: Q8 wrap-up - finish outputs & review
+DESCRIPTION:Q8 - Part III block 2 + exams\, week 13 of 13.\nFinish Part III
+  essay (~40 pages\, alpha standard). Timed Part III past papers for all 8 
+ courses. Submit F2. Fellowship applications. Publish one set of public lec
+ ture notes.\nEnd-of-quarter target: Part III essay done\; timed Part III p
+ apers\; F2 submitted\; fellowship applications sent.\nGuide: https://claud
+ e.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281129
+TRANSP:TRANSPARENT
+CATEGORIES:Weekly plan
+END:VEVENT
+BEGIN:VEVENT
+UID:bbb1238f-1d94-4dff-aa20-b2b61413fe14@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE Q1: Part IA complete
+DESCRIPTION:All 32 IA example sheets\; two timed IA papers.\nGuide: https:/
+ /claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE Q1: Part IA complete
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1c3dfa9-eb71-4aef-b144-c2e5de5dc49c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE Q2: IB part 1 complete
+DESCRIPTION:7 IB courses\; own LaTeX notes.\nGuide: https://claude.ai/artif
+ act/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE Q2: IB part 1 complete
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1a740fcb-ef20-43da-b1c5-a036707e0c98@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE Q3: IB complete + CATAM IB
+DESCRIPTION:CATAM IB reports\; two timed IB papers.\nGuide: https://claude.
+ ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE Q3: IB complete + CATAM IB
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d54f87-bbd0-4ace-956c-fa13ebb11d95@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE Year 1: IA + IB + 9 Part II courses
+DESCRIPTION:Review progress honestly\; adjust Year 2 if behind (drop option
+ al Part II courses first).\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQ
+ etL3husH9Y
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE Year 1: IA + IB + 9 Part II courses
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1135ab51-9d7a-448a-a385-bc208b4f4317@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE Q5: CATAM II 30 units complete
+DESCRIPTION:1.3\, 12.9\, 1.8\, 3.1 written up and on GitHub.\nGuide: https:
+ //claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE Q5: CATAM II 30 units complete
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dd607310-7504-4368-9b30-eb25a94768bc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: start Part II dissertation (P1)
+DESCRIPTION:Topic: 'When Do Physics-Informed Networks Beat Classical Solver
+ s? A Cost-Accuracy Study for Parabolic PDEs'. Week 1: literature map\; Wee
+ k 2-3: baseline reproduced.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZ
+ QetL3husH9Y
+DTSTART;VALUE=DATE:20280329
+DTEND;VALUE=DATE:20280330
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: start Part II dissertation (P1)
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca12a841-0a8c-468b-9bb4-635356f62de8@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: Part II dissertation submitted to yourself + arXiv
+DESCRIPTION:25-40 pages. Post to arXiv (math.NA). Ask one contact for feedb
+ ack.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280511
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: Part II dissertation submitted to yourself + arXiv
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b37dffc8-7b70-4b64-b9d7-983908ed51ed@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: F1 first full draft
+DESCRIPTION:F1: 'A Posteriori Error Certificates for Physics-Informed Surro
+ gates of Parabolic PDEs'.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQe
+ tL3husH9Y
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: F1 first full draft
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9cbe450-1886-4224-866b-2b1a63b76daf@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:START Part III
+DESCRIPTION:8 courses over 6 months. Download the Part III example sheets a
+ nd past papers.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:START Part III
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a3135a-4564-4b36-bfec-5ba363539b6d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: choose Part III essay title
+DESCRIPTION:E1\, E3 or E7 recommended. Write a 2-page proposal.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: choose Part III essay title
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2670813-1964-423f-9337-05783c78a498@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: submit F1
+DESCRIPTION:Target: SIAM Journal on Scientific Computing or Journal of Comp
+ utational Physics.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH
+ 9Y
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: submit F1
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d1702e9-4c03-4bdf-b696-2c0451123070@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: Part III essay first draft
+DESCRIPTION:About 40 pages\; ask one Cambridge contact for comments.\nGuide
+ : https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: Part III essay first draft
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb1cc996-de6c-4711-81a5-e68227a3b9ec@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: F2 first full draft
+DESCRIPTION:F2: 'Identifiability-Aware Digital Twins: Profile-Likelihood Ex
+ perimental Design for Lumped-Parameter Cardiovascular Models'.\nGuide: htt
+ ps://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: F2 first full draft
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6277f00-c8a2-4b08-b042-cc07b5aae98c@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: Part III essay final
+DESCRIPTION:Alpha standard. Recast as a journal paper over the next weeks.\
+ nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: Part III essay final
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56b98c32-7444-4bf2-a103-7e1b0625f7dc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:PAPER: submit F2
+DESCRIPTION:Target: Journal of the Royal Society Interface.\nGuide: https:/
+ /claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAPER: submit F2
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4aa52d7-da12-495c-a964-bbdcad8529bc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Timed Part III exams (self-set)
+DESCRIPTION:One past paper per Part III course\, 3 hours each\, across this
+  and the next week.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3hus
+ H9Y
+DTSTART;VALUE=DATE:20281108
+DTEND;VALUE=DATE:20281109
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Timed Part III exams (self-set)
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd02f2b9-b2c2-40c5-8394-8d3dd5ca9ac0@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:MILESTONE: Programme complete
+DESCRIPTION:IA-III covered\; Part II dissertation\; Part III essay\; F1 + F
+ 2 submitted\; public lecture notes published. Next: F3-F6 and fellowship i
+ nterviews.\nGuide: https://claude.ai/artifact/2eJFjV1vbXZQetL3husH9Y
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+TRANSP:TRANSPARENT
+CATEGORIES:Milestone
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MILESTONE: Programme complete
+TRIGGER:-PT1440M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc2e3d4-ec69-4982-9329-4395b2299441@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:OUTREACH: Prepare outreach kit
+DESCRIPTION:Write a one-page research statement\, a 2-slide summary of your
+  PhD (PINN/surrogate/digital twin)\, update Google Scholar\, ORCID and a s
+ imple academic website. Every email from here on links to these.
+DTSTART;TZID=Europe/London:20261222T100000
+DTEND;TZID=Europe/London:20261222T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OUTREACH: Prepare outreach kit
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf79dc75-9962-4000-a4c5-53c309d98a90@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Steven Niederer (Imperial College London / Alan Turin
+ g Institute) - cardiac digital twins
+DESCRIPTION:WHY: leading UK cardiac digital-twin group\; fits F2 (identifia
+ bility-aware digital twins) and your GNN LV-mechanics papers.\nSEND: 150-w
+ ord email\, your GNN/LV papers\, one concrete idea (profile-likelihood ide
+ ntifiability for lumped cardiovascular models). Ask for a 20-minute call.\
+ nLinked output: F2\n\nEMAIL TEMPLATE (adapt): Subject: Physics-informed su
+ rrogates for <topic> - possible collaboration\nDear Prof/Dr <name>\, I am 
+ a PhD researcher at Sheffield Hallam working on physics-informed surrogate
+  models and digital twins (<1 line on your strongest result + link>). Your
+  work on <specific paper> is directly relevant to <specific problem>. I wo
+ uld value 20 minutes to discuss <one concrete idea>. I have attached <pape
+ r/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore sending: check th
+ eir current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20270112T100000
+DTEND;TZID=Europe/London:20270112T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Steven Niederer (Imperial College London / Alan T
+ uring Institute) - cardiac digital twins
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec58f23-d304-4629-b607-f3bd483f367e@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Steven Niederer (Imperial College London / Alan Tur
+ ing Institute)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270202T100000
+DTEND;TZID=Europe/London:20270202T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Steven Niederer (Imperial College London / Alan
+  Turing Institute)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a797e409-2a5a-4abf-b289-7aeac8548073@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Paris Perdikaris (University of Pennsylvania) - PINN 
+ theory
+DESCRIPTION:WHY: co-author of the founding PINN papers and the gradient-pat
+ hology / NTK analysis\; fits F1 (error certificates for PINNs).\nSEND: you
+ r yeast fermentation PINN paper + 1 paragraph on the a-posteriori error id
+ ea. Ask for feedback or a co-supervised student project.\nLinked output: F
+ 1\n\nEMAIL TEMPLATE (adapt): Subject: Physics-informed surrogates for <top
+ ic> - possible collaboration\nDear Prof/Dr <name>\, I am a PhD researcher 
+ at Sheffield Hallam working on physics-informed surrogate models and digit
+ al twins (<1 line on your strongest result + link>). Your work on <specifi
+ c paper> is directly relevant to <specific problem>. I would value 20 minu
+ tes to discuss <one concrete idea>. I have attached <paper/1-page summary>
+ . Best wishes\, Emmanuel Lwele.\nBefore sending: check their current affil
+ iation and email on their department page.
+DTSTART;TZID=Europe/London:20270209T100000
+DTEND;TZID=Europe/London:20270209T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Paris Perdikaris (University of Pennsylvania) - P
+ INN theory
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88047d98-467f-4980-baae-cf747a9edb4f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Paris Perdikaris (University of Pennsylvania)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270302T100000
+DTEND;TZID=Europe/London:20270302T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Paris Perdikaris (University of Pennsylvania)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da1bacdd-357d-42ad-a222-46c765095b99@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Dr Matthew Colbrook (DAMTP\, University of Cambridge) - Ko
+ opman spectra
+DESCRIPTION:WHY: author of rigorous data-driven Koopman spectral methods an
+ d lecturer of the Part III course 'Spectra\, Algorithms\, and Data in Infi
+ nite Dimensions'\; fits E1\, E2\, F3.\nSEND: short email proposing Koopman
+ /neural-operator surrogates for bioprocess dynamics\; ask about DAMTP semi
+ nars you can attend and whether a short visit is possible.\nLinked output:
+  F3\n\nEMAIL TEMPLATE (adapt): Subject: Physics-informed surrogates for <t
+ opic> - possible collaboration\nDear Prof/Dr <name>\, I am a PhD researche
+ r at Sheffield Hallam working on physics-informed surrogate models and dig
+ ital twins (<1 line on your strongest result + link>). Your work on <speci
+ fic paper> is directly relevant to <specific problem>. I would value 20 mi
+ nutes to discuss <one concrete idea>. I have attached <paper/1-page summar
+ y>. Best wishes\, Emmanuel Lwele.\nBefore sending: check their current aff
+ iliation and email on their department page.
+DTSTART;TZID=Europe/London:20270309T100000
+DTEND;TZID=Europe/London:20270309T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Dr Matthew Colbrook (DAMTP\, University of Cambridge) 
+ - Koopman spectra
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5a7561-0c5e-45c0-8dea-f3da3b0f04fc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Dr Matthew Colbrook (DAMTP\, University of Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270330T100000
+DTEND;TZID=Europe/London:20270330T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Dr Matthew Colbrook (DAMTP\, University of Cambridge
+ )
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8dbe027-9722-4834-9d8a-68b9a058248f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Carola-Bibiane Schoenlieb (DAMTP\, Cambridge) - inver
+ se problems and ML
+DESCRIPTION:WHY: leads Cambridge Image Analysis and the Cambridge Centre fo
+ r Mathematics of Information in Healthcare\; links inverse problems with m
+ edical digital twins (your CMPB inverse paper).\nSEND: your inverse-proble
+ m paper\; ask about group seminars\, visiting researcher options\, and fel
+ lowship hosting.\nLinked output: Network\n\nEMAIL TEMPLATE (adapt): Subjec
+ t: Physics-informed surrogates for <topic> - possible collaboration\nDear 
+ Prof/Dr <name>\, I am a PhD researcher at Sheffield Hallam working on phys
+ ics-informed surrogate models and digital twins (<1 line on your strongest
+  result + link>). Your work on <specific paper> is directly relevant to <s
+ pecific problem>. I would value 20 minutes to discuss <one concrete idea>.
+  I have attached <paper/1-page summary>. Best wishes\, Emmanuel Lwele.\nBe
+ fore sending: check their current affiliation and email on their departmen
+ t page.
+DTSTART;TZID=Europe/London:20270406T100000
+DTEND;TZID=Europe/London:20270406T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Carola-Bibiane Schoenlieb (DAMTP\, Cambridge) - i
+ nverse problems and ML
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c93640ff-ab28-4dbc-8540-dba1c23dc647@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Carola-Bibiane Schoenlieb (DAMTP\, Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270427T100000
+DTEND;TZID=Europe/London:20270427T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Carola-Bibiane Schoenlieb (DAMTP\, Cambridge)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6b1cab-8b0a-4cf5-806e-9f5690dd6269@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Karen Willcox (Oden Institute\, UT Austin) - digital 
+ twin foundations
+DESCRIPTION:WHY: author of the probabilistic-graphical-model foundation for
+  digital twins\; fits F2 and F4 and your thesis framing.\nSEND: 1-page sum
+ mary of your surrogate framework\; ask if a member of her group would co-a
+ uthor a short perspective or comparison study.\nLinked output: F2/F4\n\nEM
+ AIL TEMPLATE (adapt): Subject: Physics-informed surrogates for <topic> - p
+ ossible collaboration\nDear Prof/Dr <name>\, I am a PhD researcher at Shef
+ field Hallam working on physics-informed surrogate models and digital twin
+ s (<1 line on your strongest result + link>). Your work on <specific paper
+ > is directly relevant to <specific problem>. I would value 20 minutes to 
+ discuss <one concrete idea>. I have attached <paper/1-page summary>. Best 
+ wishes\, Emmanuel Lwele.\nBefore sending: check their current affiliation 
+ and email on their department page.
+DTSTART;TZID=Europe/London:20270504T100000
+DTEND;TZID=Europe/London:20270504T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Karen Willcox (Oden Institute\, UT Austin) - digi
+ tal twin foundations
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:db4fa07f-98d7-45d1-a13c-82adecc0c72e@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Karen Willcox (Oden Institute\, UT Austin)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270525T100000
+DTEND;TZID=Europe/London:20270525T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Karen Willcox (Oden Institute\, UT Austin)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f7936c81-2481-43d2-90cb-6f5d8b2547e4@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Siddhartha Mishra (ETH Zurich) - generalisation error
+  of PINNs
+DESCRIPTION:WHY: author of PINN generalisation-error estimates\, the templa
+ te for essay E3 and paper F1.\nSEND: draft outline of F1 (theorem + numeri
+ cal test)\; ask for feedback.\nLinked output: F1\n\nEMAIL TEMPLATE (adapt)
+ : Subject: Physics-informed surrogates for <topic> - possible collaboratio
+ n\nDear Prof/Dr <name>\, I am a PhD researcher at Sheffield Hallam working
+  on physics-informed surrogate models and digital twins (<1 line on your s
+ trongest result + link>). Your work on <specific paper> is directly releva
+ nt to <specific problem>. I would value 20 minutes to discuss <one concret
+ e idea>. I have attached <paper/1-page summary>. Best wishes\, Emmanuel Lw
+ ele.\nBefore sending: check their current affiliation and email on their d
+ epartment page.
+DTSTART;TZID=Europe/London:20270601T100000
+DTEND;TZID=Europe/London:20270601T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Siddhartha Mishra (ETH Zurich) - generalisation e
+ rror of PINNs
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b3389b86-5bae-489f-a25d-193753b3dcf2@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Siddhartha Mishra (ETH Zurich)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270622T100000
+DTEND;TZID=Europe/London:20270622T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Siddhartha Mishra (ETH Zurich)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8048215a-c33a-43ba-ba25-88aa4e08447b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Eric Lauga (DAMTP\, Cambridge) - biological flows
+DESCRIPTION:WHY: lecturer of Part III 'Biological Flows'\; fits E10 (arteri
+ al wave propagation) and your cardiovascular work.\nSEND: short note on Wi
+ ndkessel/1D arterial surrogates\; ask whether a Part III or summer student
+  project could be co-supervised.\nLinked output: E10\n\nEMAIL TEMPLATE (ad
+ apt): Subject: Physics-informed surrogates for <topic> - possible collabor
+ ation\nDear Prof/Dr <name>\, I am a PhD researcher at Sheffield Hallam wor
+ king on physics-informed surrogate models and digital twins (<1 line on yo
+ ur strongest result + link>). Your work on <specific paper> is directly re
+ levant to <specific problem>. I would value 20 minutes to discuss <one con
+ crete idea>. I have attached <paper/1-page summary>. Best wishes\, Emmanue
+ l Lwele.\nBefore sending: check their current affiliation and email on the
+ ir department page.
+DTSTART;TZID=Europe/London:20270629T100000
+DTEND;TZID=Europe/London:20270629T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Eric Lauga (DAMTP\, Cambridge) - biological flows
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebcf208d-741b-42ef-8f6b-7f7c30008969@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Eric Lauga (DAMTP\, Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270720T100000
+DTEND;TZID=Europe/London:20270720T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Eric Lauga (DAMTP\, Cambridge)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d10c10db-432b-4458-ad3c-7f8a0b043210@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Declan O'Regan (Imperial College London\, MRC LMS) - 
+ cardiac imaging AI
+DESCRIPTION:WHY: cardiac MRI + AI group with large imaging datasets\; fits 
+ your echo/cardiac digital-twin paper and F4.\nSEND: concrete data-access o
+ r validation question for the cardiac digital twin\; offer your GNN surrog
+ ate as a tool.\nLinked output: F4\n\nEMAIL TEMPLATE (adapt): Subject: Phys
+ ics-informed surrogates for <topic> - possible collaboration\nDear Prof/Dr
+  <name>\, I am a PhD researcher at Sheffield Hallam working on physics-inf
+ ormed surrogate models and digital twins (<1 line on your strongest result
+  + link>). Your work on <specific paper> is directly relevant to <specific
+  problem>. I would value 20 minutes to discuss <one concrete idea>. I have
+  attached <paper/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore se
+ nding: check their current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20270727T100000
+DTEND;TZID=Europe/London:20270727T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Declan O'Regan (Imperial College London\, MRC LMS
+ ) - cardiac imaging AI
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:578aa807-28e1-4718-8676-28a9c228df2b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Declan O'Regan (Imperial College London\, MRC LMS)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270817T100000
+DTEND;TZID=Europe/London:20270817T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Declan O'Regan (Imperial College London\, MRC L
+ MS)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbf1c29-4504-49d4-81f6-cea4920512dd@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Rajen Shah (Statistical Laboratory\, Cambridge) - mod
+ ern statistics / UQ
+DESCRIPTION:WHY: lecturer of Part III 'Modern Statistical Methods'\; fits E
+ 7 (conformal UQ for digital twins).\nSEND: 1 paragraph on conformal predic
+ tion for surrogate models\; ask for reading suggestions and seminar access
+ .\nLinked output: E7\n\nEMAIL TEMPLATE (adapt): Subject: Physics-informed 
+ surrogates for <topic> - possible collaboration\nDear Prof/Dr <name>\, I a
+ m a PhD researcher at Sheffield Hallam working on physics-informed surroga
+ te models and digital twins (<1 line on your strongest result + link>). Yo
+ ur work on <specific paper> is directly relevant to <specific problem>. I 
+ would value 20 minutes to discuss <one concrete idea>. I have attached <pa
+ per/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore sending: check 
+ their current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20270824T100000
+DTEND;TZID=Europe/London:20270824T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Rajen Shah (Statistical Laboratory\, Cambridge) -
+  modern statistics / UQ
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87db7ed1-b796-4ac5-ab13-72fac9792467@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Rajen Shah (Statistical Laboratory\, Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20270914T100000
+DTEND;TZID=Europe/London:20270914T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Rajen Shah (Statistical Laboratory\, Cambridge)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cacfc2aa-8d97-46dc-b484-6f58e6990b1f@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Steven Brunton (University of Washington) - data-driv
+ en dynamics
+DESCRIPTION:WHY: SINDy and Koopman methods\; fits F3 and the bioprocess sur
+ rogate line.\nSEND: F3 idea + your fermentation data\; propose a joint ben
+ chmark.\nLinked output: F3\n\nEMAIL TEMPLATE (adapt): Subject: Physics-inf
+ ormed surrogates for <topic> - possible collaboration\nDear Prof/Dr <name>
+ \, I am a PhD researcher at Sheffield Hallam working on physics-informed s
+ urrogate models and digital twins (<1 line on your strongest result + link
+ >). Your work on <specific paper> is directly relevant to <specific proble
+ m>. I would value 20 minutes to discuss <one concrete idea>. I have attach
+ ed <paper/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore sending: 
+ check their current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20270921T100000
+DTEND;TZID=Europe/London:20270921T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Steven Brunton (University of Washington) - data-
+ driven dynamics
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca61337-f4c8-4b06-aeff-23145979e337@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Steven Brunton (University of Washington)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20271012T100000
+DTEND;TZID=Europe/London:20271012T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Steven Brunton (University of Washington)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee3a3abc-2145-48a5-8efd-a9a4bf4c2e1a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Dr Qingyuan Zhao (Statistical Laboratory\, Cambridge) - ca
+ usal inference
+DESCRIPTION:WHY: lecturer of Part III 'Causal Inference and Statistical Des
+ igns'\; fits E8 (counterfactual prediction with patient digital twins).\nS
+ END: short email on causal questions for digital twins\; ask for 2-3 key p
+ apers.\nLinked output: E8\n\nEMAIL TEMPLATE (adapt): Subject: Physics-info
+ rmed surrogates for <topic> - possible collaboration\nDear Prof/Dr <name>\
+ , I am a PhD researcher at Sheffield Hallam working on physics-informed su
+ rrogate models and digital twins (<1 line on your strongest result + link>
+ ). Your work on <specific paper> is directly relevant to <specific problem
+ >. I would value 20 minutes to discuss <one concrete idea>. I have attache
+ d <paper/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore sending: c
+ heck their current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20271019T100000
+DTEND;TZID=Europe/London:20271019T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Dr Qingyuan Zhao (Statistical Laboratory\, Cambridge) 
+ - causal inference
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c00962ce-cc29-4594-87a0-f0b7053f5ec9@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Dr Qingyuan Zhao (Statistical Laboratory\, Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20271109T100000
+DTEND;TZID=Europe/London:20271109T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Dr Qingyuan Zhao (Statistical Laboratory\, Cambridge
+ )
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da10f6ea-1653-4379-969c-5b618ca7754a@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:CONTACT: Prof Rich Kerswell (DAMTP\, Cambridge) - hydrodynamic stab
+ ility
+DESCRIPTION:WHY: lecturer of Part III 'Hydrodynamic Stability'\; optional p
+ ure-applied essay E12.\nSEND: only if you choose E12 or arterial transitio
+ n work.\nLinked output: E12\n\nEMAIL TEMPLATE (adapt): Subject: Physics-in
+ formed surrogates for <topic> - possible collaboration\nDear Prof/Dr <name
+ >\, I am a PhD researcher at Sheffield Hallam working on physics-informed 
+ surrogate models and digital twins (<1 line on your strongest result + lin
+ k>). Your work on <specific paper> is directly relevant to <specific probl
+ em>. I would value 20 minutes to discuss <one concrete idea>. I have attac
+ hed <paper/1-page summary>. Best wishes\, Emmanuel Lwele.\nBefore sending:
+  check their current affiliation and email on their department page.
+DTSTART;TZID=Europe/London:20271130T100000
+DTEND;TZID=Europe/London:20271130T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CONTACT: Prof Rich Kerswell (DAMTP\, Cambridge) - hydrodynamic 
+ stability
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2948bda3-6f06-4f0c-b1be-f0f9595bc8b6@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:FOLLOW-UP: Prof Rich Kerswell (DAMTP\, Cambridge)
+DESCRIPTION:If no reply: send one short\, polite follow-up with one new thi
+ ng (a result\, a figure\, a draft). If they replied: send the agreed item 
+ and book the call.
+DTSTART;TZID=Europe/London:20271221T100000
+DTEND;TZID=Europe/London:20271221T102000
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOLLOW-UP: Prof Rich Kerswell (DAMTP\, Cambridge)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddfe2ba-9012-42fb-86c5-07c2df5aad54@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:OUTREACH: Re-contact the 3 warmest collaborators
+DESCRIPTION:Send a 6-month progress update (what you did with their advice\
+ , a draft or result) to the three people who replied best. Propose one con
+ crete joint output each (paper\, workshop talk\, student project).
+DTSTART;TZID=Europe/London:20280125T100000
+DTEND;TZID=Europe/London:20280125T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OUTREACH: Re-contact the 3 warmest collaborators
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17240622-85bd-4399-ac77-0178a932068b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:OUTREACH: Collaborator update + co-author invitations for F1/F2
+DESCRIPTION:Share F1 submission and F2 draft\; invite co-authors where they
+  contributed. Ask 1-2 senior contacts if they would act as referees or hos
+ ts for fellowship applications.
+DTSTART;TZID=Europe/London:20280530T100000
+DTEND;TZID=Europe/London:20280530T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OUTREACH: Collaborator update + co-author invitations for F1/F2
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c03221b0-ba64-410b-aa35-d2f43b994707@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:OUTREACH: Fellowship hosts and referees
+DESCRIPTION:Confirm host institution and mentor (e.g. a Cambridge DAMTP/Sta
+ ts Lab contact) and three referees for fellowship applications. Check curr
+ ent deadlines for Royal Society\, Royal Commission for the Exhibition of 1
+ 851\, Leverhulme\, UKRI and Cambridge college Junior Research Fellowships.
+DTSTART;TZID=Europe/London:20280905T100000
+DTEND;TZID=Europe/London:20280905T104500
+CATEGORIES:Collaboration
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OUTREACH: Fellowship hosts and referees
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b30d7e96-eeb2-4788-8a28-2312b05c62ee@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20261227T170000
+DTEND;TZID=Europe/London:20261227T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a5efa8-4cb1-4fb5-a976-664e1a17496b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270131T170000
+DTEND;TZID=Europe/London:20270131T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1177cae-1b9a-4526-b32c-ecf0c6bbf671@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270228T170000
+DTEND;TZID=Europe/London:20270228T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35d17b62-bbe0-454b-a25a-c6accc8503c3@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270328T170000
+DTEND;TZID=Europe/London:20270328T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7873a519-b94a-49ea-b78a-90b1f7cbd88d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270425T170000
+DTEND;TZID=Europe/London:20270425T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b44da4-a1fa-4876-908c-0e7dba46ee70@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270530T170000
+DTEND;TZID=Europe/London:20270530T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:372c2eb9-5903-4e19-ac5f-c2db2cb5f959@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270627T170000
+DTEND;TZID=Europe/London:20270627T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49e4056b-e5ee-4951-85f1-29241798e955@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270725T170000
+DTEND;TZID=Europe/London:20270725T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a6bc57f-1040-4bc7-89a9-09c39ae7094b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270829T170000
+DTEND;TZID=Europe/London:20270829T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e372e05e-9d04-49fd-8c3e-36353be689fe@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20270926T170000
+DTEND;TZID=Europe/London:20270926T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c6b21105-d2fb-4b16-95fd-4ea414031d7e@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20271031T170000
+DTEND;TZID=Europe/London:20271031T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6df7e10f-6035-4574-9a60-e7406d43870b@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20271128T170000
+DTEND;TZID=Europe/London:20271128T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce08b541-cc20-4b7c-9532-630ae901765d@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20271226T170000
+DTEND;TZID=Europe/London:20271226T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a3e6d25-0f90-4f17-ac40-68e4d1c6fb23@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280130T170000
+DTEND;TZID=Europe/London:20280130T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feb6db42-da99-470c-8041-21e808f37d70@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280227T170000
+DTEND;TZID=Europe/London:20280227T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:395e3352-90fc-4848-aa54-779359fb1d06@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280326T170000
+DTEND;TZID=Europe/London:20280326T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3aa847-4a46-4c90-a741-dcfcc686caaa@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280430T170000
+DTEND;TZID=Europe/London:20280430T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a585761-b96e-42b5-8f56-45f83040cf70@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280528T170000
+DTEND;TZID=Europe/London:20280528T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3572a312-397a-495d-958b-ef99a6661bbc@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280625T170000
+DTEND;TZID=Europe/London:20280625T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eacaae7e-c434-49f3-bf97-d87696c7e234@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280730T170000
+DTEND;TZID=Europe/London:20280730T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:348fd158-9744-4303-95a0-1e1531774aea@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280827T170000
+DTEND;TZID=Europe/London:20280827T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2beac320-761e-4e82-93b3-65bf150a2663@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20280924T170000
+DTEND;TZID=Europe/London:20280924T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c6a270e9-1fcc-4931-ab26-3398b8a0f274@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20281029T170000
+DTEND;TZID=Europe/London:20281029T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:701af713-7ba8-4e0f-ad55-df6e5fbb7f26@tripos-plan
+DTSTAMP:20261202T022117Z
+SUMMARY:Monthly review (30 min)
+DESCRIPTION:Tick off sheets and outputs against the weekly plan. Behind by 
+ more than 2 weeks? Drop the next optional course or move fast-track course
+ s to past papers only. Update literature map\; check Google Scholar alerts
+ \; log contacts and replies.
+DTSTART;TZID=Europe/London:20281126T170000
+DTEND;TZID=Europe/London:20281126T173000
+CATEGORIES:Review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly review (30 min)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

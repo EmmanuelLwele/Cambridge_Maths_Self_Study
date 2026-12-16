@@ -1,0 +1,138 @@
+Week,Date,Quarter,Part / Type,Courses / Item,Tasks / Details
+1,2026-12-02,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,start: read the schedule and first third of the notes; Sheet 1
+2,2026-12-09,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,work through the notes in order; Sheets 1-2
+3,2026-12-16,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,work through the notes in order; Sheet 2
+3,2026-12-22,,CONTACT,Prepare outreach kit,"Write a one-page research statement, a 2-slide summary of your PhD (PINN/surrogate/digital twin), update Google Scholar, ORCID and a simple academic website. Every email from here on links to these."
+4,2026-12-23,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,work through the notes in order; Sheet 3
+5,2026-12-30,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,work through the notes in order; Sheets 3-4
+6,2027-01-06,Q1,Part IA,Numbers and Sets; Groups; Vectors and Matrices; Differential Equations,finish the notes; do 2 past Tripos questions per course; Sheet 4
+6,2027-01-12,,CONTACT,Prof Steven Niederer (Imperial College London / Alan Turing Institute) - cardiac digital twins,"WHY: leading UK cardiac digital-twin group; fits F2 (identifiability-aware digital twins) and your GNN LV-mechanics papers. SEND: 150-word email, your GNN/LV papers, one concrete idea (profile-likelihood identifiability for lumped cardiovascular models). Ask for a 20-minute call."
+7,2027-01-13,Q1,Part IA,Analysis I; Probability; Vector Calculus; Dynamics and Relativity,start: read the schedule and first third of the notes; Sheet 1
+8,2027-01-20,Q1,Part IA,Analysis I; Probability; Vector Calculus; Dynamics and Relativity,work through the notes in order; Sheets 1-2
+9,2027-01-27,Q1,Part IA,Analysis I; Probability; Vector Calculus; Dynamics and Relativity,work through the notes in order; Sheets 2-3
+10,2027-02-03,Q1,Part IA,Analysis I; Probability; Vector Calculus; Dynamics and Relativity,work through the notes in order; Sheets 3-4
+10,2027-02-09,,CONTACT,Prof Paris Perdikaris (University of Pennsylvania) - PINN theory,WHY: co-author of the founding PINN papers and the gradient-pathology / NTK analysis; fits F1 (error certificates for PINNs). SEND: your yeast fermentation PINN paper + 1 paragraph on the a-posteriori error idea. Ask for feedback or a co-supervised student project.
+11,2027-02-10,Q1,Part IA,Analysis I; Probability; Vector Calculus; Dynamics and Relativity,finish the notes; do 2 past Tripos questions per course; Sheet 4
+12,2027-02-17,Q1,Part IA,Wrap-up,"Two full timed Part IA papers (past Tripos papers, 2019-2024). Finish any missing example sheets."
+13,2027-02-24,Q1,Part IA,Wrap-up,"Two full timed Part IA papers (past Tripos papers, 2019-2024). Finish any missing example sheets."
+13,2027-03-02,,MILESTONE/PAPER,MILESTONE Q1: Part IA complete,All 32 IA example sheets; two timed IA papers.
+14,2027-03-03,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,start: read the schedule and first third of the notes; Sheet 1
+14,2027-03-09,,CONTACT,"Dr Matthew Colbrook (DAMTP, University of Cambridge) - Koopman spectra","WHY: author of rigorous data-driven Koopman spectral methods and lecturer of the Part III course 'Spectra, Algorithms, and Data in Infinite Dimensions'; fits E1, E2, F3. SEND: short email proposing Koopman/neural-operator surrogates for bioprocess dynamics; ask about DAMTP seminars you can attend and whether a short visit is possible."
+15,2027-03-10,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,work through the notes in order; Sheets 1-2
+16,2027-03-17,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,work through the notes in order; Sheet 2
+17,2027-03-24,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,work through the notes in order; Sheet 3
+18,2027-03-31,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,work through the notes in order; Sheets 3-4
+18,2027-04-06,,CONTACT,"Prof Carola-Bibiane Schoenlieb (DAMTP, Cambridge) - inverse problems and ML","WHY: leads Cambridge Image Analysis and the Cambridge Centre for Mathematics of Information in Healthcare; links inverse problems with medical digital twins (your CMPB inverse paper). SEND: your inverse-problem paper; ask about group seminars, visiting researcher options, and fellowship hosting."
+19,2027-04-07,Q2,Part IB (part 1),Linear Algebra; Analysis and Topology; Methods; Markov Chains,finish the notes; do 2 past Tripos questions per course; Sheet 4
+20,2027-04-14,Q2,Part IB (part 1),"Quantum Mechanics; Groups, Rings and Modules; Complex Analysis",start: read the schedule and first third of the notes; Sheet 1
+21,2027-04-21,Q2,Part IB (part 1),"Quantum Mechanics; Groups, Rings and Modules; Complex Analysis",work through the notes in order; Sheets 1-2
+22,2027-04-28,Q2,Part IB (part 1),"Quantum Mechanics; Groups, Rings and Modules; Complex Analysis",work through the notes in order; Sheets 2-3
+22,2027-05-04,,CONTACT,"Prof Karen Willcox (Oden Institute, UT Austin) - digital twin foundations",WHY: author of the probabilistic-graphical-model foundation for digital twins; fits F2 and F4 and your thesis framing. SEND: 1-page summary of your surrogate framework; ask if a member of her group would co-author a short perspective or comparison study.
+23,2027-05-05,Q2,Part IB (part 1),"Quantum Mechanics; Groups, Rings and Modules; Complex Analysis",work through the notes in order; Sheets 3-4
+24,2027-05-12,Q2,Part IB (part 1),"Quantum Mechanics; Groups, Rings and Modules; Complex Analysis",finish the notes; do 2 past Tripos questions per course; Sheet 4
+25,2027-05-19,Q2,Part IB (part 1),Wrap-up,Write your own typeset LaTeX notes for Linear Algebra and Analysis and Topology. Timed IB questions.
+26,2027-05-26,Q2,Part IB (part 1),Wrap-up,Write your own typeset LaTeX notes for Linear Algebra and Analysis and Topology. Timed IB questions.
+26,2027-06-01,,MILESTONE/PAPER,MILESTONE Q2: IB part 1 complete,7 IB courses; own LaTeX notes.
+26,2027-06-01,,CONTACT,Prof Siddhartha Mishra (ETH Zurich) - generalisation error of PINNs,"WHY: author of PINN generalisation-error estimates, the template for essay E3 and paper F1. SEND: draft outline of F1 (theorem + numerical test); ask for feedback."
+27,2027-06-02,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,start: read the schedule and first third of the notes; Sheet 1
+28,2027-06-09,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,work through the notes in order; Sheets 1-2
+29,2027-06-16,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,work through the notes in order; Sheet 2
+30,2027-06-23,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,work through the notes in order; Sheet 3
+30,2027-06-29,,CONTACT,"Prof Eric Lauga (DAMTP, Cambridge) - biological flows",WHY: lecturer of Part III 'Biological Flows'; fits E10 (arterial wave propagation) and your cardiovascular work. SEND: short note on Windkessel/1D arterial surrogates; ask whether a Part III or summer student project could be co-supervised.
+31,2027-06-30,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,work through the notes in order; Sheets 3-4
+32,2027-07-07,Q3,Part IB (part 2) + first Part II course,Geometry; Electromagnetism; Fluid Dynamics; Numerical Analysis,finish the notes; do 2 past Tripos questions per course; Sheet 4
+33,2027-07-14,Q3,Part IB (part 2) + first Part II course,Statistics; Variational Principles; Optimisation; Probability and Measure (Part II),start: read the schedule and first third of the notes; Sheet 1
+34,2027-07-21,Q3,Part IB (part 2) + first Part II course,Statistics; Variational Principles; Optimisation; Probability and Measure (Part II),work through the notes in order; Sheets 1-2
+34,2027-07-27,,CONTACT,"Prof Declan O'Regan (Imperial College London, MRC LMS) - cardiac imaging AI",WHY: cardiac MRI + AI group with large imaging datasets; fits your echo/cardiac digital-twin paper and F4. SEND: concrete data-access or validation question for the cardiac digital twin; offer your GNN surrogate as a tool.
+35,2027-07-28,Q3,Part IB (part 2) + first Part II course,Statistics; Variational Principles; Optimisation; Probability and Measure (Part II),work through the notes in order; Sheets 2-3
+36,2027-08-04,Q3,Part IB (part 2) + first Part II course,Statistics; Variational Principles; Optimisation; Probability and Measure (Part II),work through the notes in order; Sheets 3-4
+37,2027-08-11,Q3,Part IB (part 2) + first Part II course,Statistics; Variational Principles; Optimisation; Probability and Measure (Part II),finish the notes; do 2 past Tripos questions per course; Sheet 4
+38,2027-08-18,Q3,Part IB (part 2) + first Part II course,Wrap-up,"CATAM IB projects 1.1, 1.2, 2.1, 2.4 (Python + LaTeX reports). Two timed IB papers."
+38,2027-08-24,,CONTACT,"Prof Rajen Shah (Statistical Laboratory, Cambridge) - modern statistics / UQ",WHY: lecturer of Part III 'Modern Statistical Methods'; fits E7 (conformal UQ for digital twins). SEND: 1 paragraph on conformal prediction for surrogate models; ask for reading suggestions and seminar access.
+39,2027-08-25,Q3,Part IB (part 2) + first Part II course,Wrap-up,"CATAM IB projects 1.1, 1.2, 2.1, 2.4 (Python + LaTeX reports). Two timed IB papers."
+39,2027-08-31,,MILESTONE/PAPER,MILESTONE Q3: IB complete + CATAM IB,CATAM IB reports; two timed IB papers.
+40,2027-09-01,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),start: read the schedule and first third of the notes; Sheet 1
+41,2027-09-08,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),work through the notes in order; Sheets 1-2
+42,2027-09-15,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),work through the notes in order; Sheet 2
+42,2027-09-21,,CONTACT,Prof Steven Brunton (University of Washington) - data-driven dynamics,WHY: SINDy and Koopman methods; fits F3 and the bioprocess surrogate line. SEND: F3 idea + your fermentation data; propose a joint benchmark.
+43,2027-09-22,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),work through the notes in order; Sheet 3
+44,2027-09-29,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),work through the notes in order; Sheets 3-4
+45,2027-10-06,Q4,Part II block A,Linear Analysis; Galois Theory; Dynamical Systems; Numerical Analysis (II),finish the notes; do 2 past Tripos questions per course; Sheet 4
+46,2027-10-13,Q4,Part II block A,Principles of Statistics; Number Theory; Graph Theory; Asymptotic Methods,start: read the schedule and first third of the notes; Sheet 1
+46,2027-10-19,,CONTACT,"Dr Qingyuan Zhao (Statistical Laboratory, Cambridge) - causal inference",WHY: lecturer of Part III 'Causal Inference and Statistical Designs'; fits E8 (counterfactual prediction with patient digital twins). SEND: short email on causal questions for digital twins; ask for 2-3 key papers.
+47,2027-10-20,Q4,Part II block A,Principles of Statistics; Number Theory; Graph Theory; Asymptotic Methods,work through the notes in order; Sheets 1-2
+48,2027-10-27,Q4,Part II block A,Principles of Statistics; Number Theory; Graph Theory; Asymptotic Methods,work through the notes in order; Sheets 2-3
+49,2027-11-03,Q4,Part II block A,Principles of Statistics; Number Theory; Graph Theory; Asymptotic Methods,work through the notes in order; Sheets 3-4
+50,2027-11-10,Q4,Part II block A,Principles of Statistics; Number Theory; Graph Theory; Asymptotic Methods,finish the notes; do 2 past Tripos questions per course; Sheet 4
+51,2027-11-17,Q4,Part II block A,Wrap-up,CATAM II projects 1.3 (Parabolic PDEs) and 12.9 (Nonlinear Oscillators).
+52,2027-11-24,Q4,Part II block A,Wrap-up,CATAM II projects 1.3 (Parabolic PDEs) and 12.9 (Nonlinear Oscillators).
+52,2027-11-30,,MILESTONE/PAPER,MILESTONE Year 1: IA + IB + 9 Part II courses,Review progress honestly; adjust Year 2 if behind (drop optional Part II courses first).
+52,2027-11-30,,CONTACT,"Prof Rich Kerswell (DAMTP, Cambridge) - hydrodynamic stability",WHY: lecturer of Part III 'Hydrodynamic Stability'; optional pure-applied essay E12. SEND: only if you choose E12 or arterial transition work.
+53,2027-12-01,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,start: read the schedule and first third of the notes; Sheet 1
+54,2027-12-08,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,work through the notes in order; Sheets 1-2
+55,2027-12-15,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,work through the notes in order; Sheet 2
+56,2027-12-22,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,work through the notes in order; Sheet 3
+57,2027-12-29,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,work through the notes in order; Sheets 3-4
+58,2028-01-05,Q5,Part II block B,Fluid Dynamics (II); Mathematical Biology; Mathematics of Machine Learning; Applied Probability; Statistical Modelling,finish the notes; do 2 past Tripos questions per course; Sheet 4
+59,2028-01-12,Q5,Part II block B,Analysis of Functions; Differential Geometry; Representation Theory; Algebraic Topology,start: read the schedule and first third of the notes; Sheet 1
+60,2028-01-19,Q5,Part II block B,Analysis of Functions; Differential Geometry; Representation Theory; Algebraic Topology,work through the notes in order; Sheets 1-2
+60,2028-01-25,,CONTACT,Re-contact the 3 warmest collaborators,"Send a 6-month progress update (what you did with their advice, a draft or result) to the three people who replied best. Propose one concrete joint output each (paper, workshop talk, student project)."
+61,2028-01-26,Q5,Part II block B,Analysis of Functions; Differential Geometry; Representation Theory; Algebraic Topology,work through the notes in order; Sheets 2-3
+62,2028-02-02,Q5,Part II block B,Analysis of Functions; Differential Geometry; Representation Theory; Algebraic Topology,work through the notes in order; Sheets 3-4
+63,2028-02-09,Q5,Part II block B,Analysis of Functions; Differential Geometry; Representation Theory; Algebraic Topology,finish the notes; do 2 past Tripos questions per course; Sheet 4
+64,2028-02-16,Q5,Part II block B,Wrap-up,CATAM II projects 1.8 (Hyperbolic PDEs) and 3.1 (Boundary-Layer Flow): 30 units complete.
+65,2028-02-23,Q5,Part II block B,Wrap-up,CATAM II projects 1.8 (Hyperbolic PDEs) and 3.1 (Boundary-Layer Flow): 30 units complete.
+65,2028-02-29,,MILESTONE/PAPER,MILESTONE Q5: CATAM II 30 units complete,"1.3, 12.9, 1.8, 3.1 written up and on GitHub."
+66,2028-03-01,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,start: read the schedule and first third of the notes; Sheet 1
+67,2028-03-08,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 1
+68,2028-03-15,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheets 1-2
+69,2028-03-22,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 2
+70,2028-03-29,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 2
+70,2028-03-29,,MILESTONE/PAPER,PAPER: start Part II dissertation (P1),Topic: 'When Do Physics-Informed Networks Beat Classical Solvers? A Cost-Accuracy Study for Parabolic PDEs'. Week 1: literature map; Week 2-3: baseline reproduced.
+71,2028-04-05,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheets 2-3
+72,2028-04-12,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 3
+73,2028-04-19,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 3
+74,2028-04-26,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheets 3-4
+75,2028-05-03,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,work through the notes in order; Sheet 4
+76,2028-05-10,Q6,Part II block C + Part II dissertation,Statistical Physics; Waves; Further Complex Methods; Integrable Systems,finish the notes; do 2 past Tripos questions per course; Sheet 4
+76,2028-05-10,,MILESTONE/PAPER,PAPER: Part II dissertation submitted to yourself + arXiv,25-40 pages. Post to arXiv (math.NA). Ask one contact for feedback.
+77,2028-05-17,Q6,Part II block C + Part II dissertation,Wrap-up,Part II dissertation (P1 recommended: 'When Do Physics-Informed Networks Beat Classical Solvers?'). Four timed Part II papers. Draft flagship paper F1.
+78,2028-05-24,Q6,Part II block C + Part II dissertation,Wrap-up,Part II dissertation (P1 recommended: 'When Do Physics-Informed Networks Beat Classical Solvers?'). Four timed Part II papers. Draft flagship paper F1.
+78,2028-05-24,,MILESTONE/PAPER,PAPER: F1 first full draft,F1: 'A Posteriori Error Certificates for Physics-Informed Surrogates of Parabolic PDEs'.
+78,2028-05-30,,CONTACT,Collaborator update + co-author invitations for F1/F2,Share F1 submission and F2 draft; invite co-authors where they contributed. Ask 1-2 senior contacts if they would act as referees or hosts for fellowship applications.
+79,2028-05-31,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,start: read the schedule and first third of the notes; Sheet 1
+79,2028-05-31,,MILESTONE/PAPER,START Part III,8 courses over 6 months. Download the Part III example sheets and past papers.
+80,2028-06-07,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,work through the notes in order; Sheets 1-2
+81,2028-06-14,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,work through the notes in order; Sheet 2
+82,2028-06-21,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,work through the notes in order; Sheet 3
+82,2028-06-21,,MILESTONE/PAPER,PAPER: choose Part III essay title,"E1, E3 or E7 recommended. Write a 2-page proposal."
+83,2028-06-28,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,work through the notes in order; Sheets 3-4
+84,2028-07-05,Q7,Part III block 1,Analysis of PDEs; Elliptic PDEs; Stochastic Calculus,finish the notes; do 2 past Tripos questions per course; Sheet 4
+85,2028-07-12,Q7,Part III block 1,"Spectra, Algorithms, and Data in Infinite Dimensions; Mathematical Methods in Data Science; Modern Statistical Methods",start: read the schedule and first third of the notes; Sheet 1
+86,2028-07-19,Q7,Part III block 1,"Spectra, Algorithms, and Data in Infinite Dimensions; Mathematical Methods in Data Science; Modern Statistical Methods",work through the notes in order; Sheets 1-2
+87,2028-07-26,Q7,Part III block 1,"Spectra, Algorithms, and Data in Infinite Dimensions; Mathematical Methods in Data Science; Modern Statistical Methods",work through the notes in order; Sheets 2-3
+88,2028-08-02,Q7,Part III block 1,"Spectra, Algorithms, and Data in Infinite Dimensions; Mathematical Methods in Data Science; Modern Statistical Methods",work through the notes in order; Sheets 3-4
+88,2028-08-02,,MILESTONE/PAPER,PAPER: submit F1,Target: SIAM Journal on Scientific Computing or Journal of Computational Physics.
+89,2028-08-09,Q7,Part III block 1,"Spectra, Algorithms, and Data in Infinite Dimensions; Mathematical Methods in Data Science; Modern Statistical Methods",finish the notes; do 2 past Tripos questions per course; Sheet 4
+90,2028-08-16,Q7,Part III block 1,Wrap-up,"Choose Part III essay (E1, E3 or E7); literature map of 30-40 papers. Submit F1."
+91,2028-08-23,Q7,Part III block 1,Wrap-up,"Choose Part III essay (E1, E3 or E7); literature map of 30-40 papers. Submit F1."
+91,2028-08-23,,MILESTONE/PAPER,PAPER: Part III essay first draft,About 40 pages; ask one Cambridge contact for comments.
+92,2028-08-30,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,start: read the schedule and first third of the notes; Sheet 1
+92,2028-09-05,,CONTACT,Fellowship hosts and referees,"Confirm host institution and mentor (e.g. a Cambridge DAMTP/Stats Lab contact) and three referees for fellowship applications. Check current deadlines for Royal Society, Royal Commission for the Exhibition of 1851, Leverhulme, UKRI and Cambridge college Junior Research Fellowships."
+93,2028-09-06,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 1
+94,2028-09-13,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheets 1-2
+95,2028-09-20,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 2
+96,2028-09-27,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 2
+96,2028-09-27,,MILESTONE/PAPER,PAPER: F2 first full draft,F2: 'Identifiability-Aware Digital Twins: Profile-Likelihood Experimental Design for Lumped-Parameter Cardiovascular Models'.
+97,2028-10-04,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheets 2-3
+98,2028-10-11,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 3
+99,2028-10-18,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 3
+99,2028-10-18,,MILESTONE/PAPER,PAPER: Part III essay final,Alpha standard. Recast as a journal paper over the next weeks.
+100,2028-10-25,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheets 3-4
+101,2028-11-01,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,work through the notes in order; Sheet 4
+101,2028-11-01,,MILESTONE/PAPER,PAPER: submit F2,Target: Journal of the Royal Society Interface.
+102,2028-11-08,Q8,Part III block 2 + exams,Applied Analysis; Concentration Inequalities; Part III essay writing,finish the notes; do 2 past Tripos questions per course; Sheet 4
+102,2028-11-08,,MILESTONE/PAPER,Timed Part III exams (self-set),"One past paper per Part III course, 3 hours each, across this and the next week."
+103,2028-11-15,Q8,Part III block 2 + exams,Wrap-up,"Finish Part III essay (~40 pages, alpha standard). Timed Part III past papers for all 8 courses. Submit F2. Fellowship applications. Publish one set of public lecture notes."
+104,2028-11-22,Q8,Part III block 2 + exams,Wrap-up,"Finish Part III essay (~40 pages, alpha standard). Timed Part III past papers for all 8 courses. Submit F2. Fellowship applications. Publish one set of public lecture notes."
+104,2028-11-28,,MILESTONE/PAPER,MILESTONE: Programme complete,IA-III covered; Part II dissertation; Part III essay; F1 + F2 submitted; public lecture notes published. Next: F3-F6 and fellowship interviews.
